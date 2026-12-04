@@ -84,7 +84,7 @@ class IntroSkipperService(threading.Thread):
 
         # In case do nothing is selected return
         if skip_action == "2":
-            log.debug("SkipService: ignore {0} is selected".format(type))
+            log.debug("SkipService: ignore {0} is selected".format(segment_type))
             return None
 
         if dialog is None:
