@@ -10,16 +10,17 @@
 
     <controls>
         <control type="button" id="9000">
-			<left>1020</left>
-			<top>550</top>
-			<width>150</width>
-			<height>65</height>
+			<left>1080</left>
+			<top>575</top>
+			<width>90</width>
+			<height>40</height>
 			<visible>true</visible>
 			<label>Skip</label>
 			<align>center</align>
-			<texture border="1" colordiffuse="ff161616">white.png</texture>
+			<textoffsetx>10</textoffsetx>
+			<texturenofocus border="1" colordiffuse="ff161616">white.png</texturenofocus>
+			<texturefocus border="1" colordiffuse="ff525252">white.png</texturefocus>
 			<font>font12</font>
-			<onright>3014</onright>
 		</control>
     </controls>
 </window>
