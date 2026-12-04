@@ -217,10 +217,20 @@ class SkipDialog(xbmcgui.WindowXMLDialog):
     end = None
     
     has_been_dismissed_or_skipped = False
+    is_showing = False
 
     def __init__(self, *args, **kwargs):
         log.debug("SkipDialog: __init__")
         xbmcgui.WindowXML.__init__(self, *args, **kwargs)
+
+    def show(self):
+        if not self.is_showing:
+            self.is_showing = True
+            xbmcgui.WindowXMLDialog.show(self)
+
+    def close(self):
+        self.is_showing = False
+        xbmcgui.WindowXMLDialog.close(self)
 
     def onInit(self):
         log.debug("SkipDialog: onInit")
