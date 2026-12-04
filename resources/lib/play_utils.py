@@ -1735,9 +1735,9 @@ def get_item_playback_info(item_id, force_transcode):
 def get_media_segments(item_id):
     url = "/MediaSegments/{}".format(item_id)
     result = api.get(url)
-    if result is None or result["Items"] is None:
+    if not result or not result.get("Items"):
         log.debug("GetMediaSegments : Media segments cloud not be retrieved")
-        return None
+        return []
     return result["Items"]
 
 
