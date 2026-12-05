@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-06-29 05:33+0000\n"
-"Last-Translator: szekelyewy <szekely.ewy@gmail.com>\n"
+"PO-Revision-Date: 2026-12-06 23:10+0000\n"
+"Last-Translator: Botond Mattburger <botond@icloud.com>\n"
 "Language-Team: Hungarian <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/hu/>\n"
 "Language: hu_hu\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 msgctxt "#30441"
 msgid "Use cached widget data"
@@ -415,7 +415,7 @@ msgstr "A változtatásokhoz a Kodi újraindítása szükséges"
 
 msgctxt "#30126"
 msgid "Processing Item : "
-msgstr "Tétel feldolgozása:"
+msgstr "Elem feldolgozása:"
 
 msgctxt "#30120"
 msgid "Show load progress"
@@ -662,19 +662,19 @@ msgstr "Extra folytatási felszólítás észlelve"
 
 msgctxt "#30213"
 msgid "Video force 8 bit"
-msgstr "8bit-es video kényszerítése"
+msgstr "8 bites videó kényszerítése"
 
 msgctxt "#30118"
 msgid "Add resume percent to names"
-msgstr "Adjon hozzá folytatási százalékot a nevekhez"
+msgstr "Folytatási százalék hozzáadása nevekhez"
 
 msgctxt "#30116"
 msgid "Add unwatched counts to names"
-msgstr "Megnézetlenek számának hozzáadása a névhez"
+msgstr "Megnézetlenek számának hozzáadása nevekhez"
 
 msgctxt "#30020"
 msgid "Flatten single season"
-msgstr "Egyszezonos sorozat összecsukása"
+msgstr "Egyévados sorozat összecsukása"
 
 msgctxt "#30275"
 msgid "Force Transcode"
@@ -714,7 +714,7 @@ msgstr "- Folyamatban"
 
 msgctxt "#30266"
 msgid "Movies - Pages"
-msgstr "Filmek - Oldalak"
+msgstr "Filmek – Oldalak"
 
 msgctxt "#30265"
 msgid "Episodes - Next Up"
@@ -730,11 +730,11 @@ msgstr "Epizódok – Nemrég hozzáadva"
 
 msgctxt "#30262"
 msgid "TV Shows - Favorites"
-msgstr "TV Műsorok – Kedvencek"
+msgstr "Sorozatok – Kedvencek"
 
 msgctxt "#30261"
 msgid "TV Shows"
-msgstr "TV Műsorok"
+msgstr "Sorozatok"
 
 msgctxt "#30260"
 msgid "BoxSets"
@@ -742,7 +742,7 @@ msgstr "Dobozos kiadások"
 
 msgctxt "#30259"
 msgid "Movies - Favorites"
-msgstr "Filmek - Kedvencek"
+msgstr "Filmek – Kedvencek"
 
 msgctxt "#30258"
 msgid "Movies - In Progress"
@@ -758,19 +758,19 @@ msgstr "Filmek"
 
 msgctxt "#30255"
 msgid "TV Shows - A-Z"
-msgstr "TV Műsorok - A-Z"
+msgstr "TV Műsorok – A-Z"
 
 msgctxt "#30254"
 msgid "Show add-on settings"
-msgstr "Kiegészítő beállítások megjelenítése"
+msgstr "Kiegészítő-beállítások megjelenítése"
 
 msgctxt "#30252"
 msgid "Movies - A-Z"
-msgstr "Filmek - A-Z"
+msgstr "Filmek – A-Z"
 
 msgctxt "#30251"
 msgid "Movies - Genres"
-msgstr "Filmek - Műfajok"
+msgstr "Filmek – Műfajok"
 
 msgctxt "#30250"
 msgid "Unknown"
@@ -790,11 +790,11 @@ msgstr "MPEG4 átkódolás kényszerítése"
 
 msgctxt "#30240"
 msgid "Force transcode msmpeg4v3 (divx)"
-msgstr "Kényszerített átkódolás msmpeg4v3 (divx)"
+msgstr "MSMPEG4v3 (DIVX) átkódolás kényszerítése"
 
 msgctxt "#30239"
 msgid "Force transcode mpeg2"
-msgstr "Az MPEG2 átkódolásának kényszerítése"
+msgstr "MPEG2 átkódolásának kényszerítése"
 
 msgctxt "#30238"
 msgid "Playback stream options"
@@ -806,7 +806,7 @@ msgstr "Lejátszás az elejétől"
 
 msgctxt "#30236"
 msgid "Force transcode h265 (hevc)"
-msgstr "H265 (hevc) átkódolás kényszerítése"
+msgstr "H265 (HEVC) átkódolás kényszerítése"
 
 msgctxt "#30235"
 msgid "Episodes"
@@ -818,11 +818,11 @@ msgstr "Interakció"
 
 msgctxt "#30219"
 msgid " - Prompt before play"
-msgstr "- Kérelem lejátszás előtt"
+msgstr "- Rákérdezés lejátszás előtt"
 
 msgctxt "#30217"
 msgid "Prompt to delete episode after %"
-msgstr "Az epizód törlésére vonatkozó kérdés % után"
+msgstr "Epizód törlésének felajánlása % után"
 
 msgctxt "#30442"
 msgid "Simple new content check"
@@ -834,7 +834,7 @@ msgstr "Filmek"
 
 msgctxt "#30229"
 msgid "TV Shows"
-msgstr "TV Sorozatok"
+msgstr "Sorozatok"
 
 msgctxt "#30223"
 msgid "Page Size and Filtering"
@@ -842,11 +842,11 @@ msgstr "Oldalméret és szűrés"
 
 msgctxt "#30222"
 msgid "Item Layout"
-msgstr "Elem elrendezés"
+msgstr "Elem elrendezése"
 
 msgctxt "#30220"
 msgid "Prompt to delete movie after %"
-msgstr "Film törlésére vonatkozó kérdés % után"
+msgstr "Film törlésének felajánlása % után"
 
 msgctxt "#30218"
 msgid "Play next episode after %"
@@ -858,7 +858,7 @@ msgstr "Tartalmazza a cselekményt"
 
 msgctxt "#30216"
 msgid "Item Details"
-msgstr "Tétel részletei"
+msgstr "Elem részletei"
 
 msgctxt "#30215"
 msgid "On playback stop (100% = disabled)"
@@ -886,7 +886,7 @@ msgstr "Fájl közvetlen elérési útja"
 
 msgctxt "#30208"
 msgid "Max stream bitrate (Kbits)"
-msgstr "Maximális streamelési bitsebesség (Kbit/s)"
+msgstr "Maximális streamelési bitráta (kb/s)"
 
 msgctxt "#30207"
 msgid "Playback"
@@ -894,7 +894,7 @@ msgstr "Lejátszás"
 
 msgctxt "#30206"
 msgid "Playback type"
-msgstr "Lejátszási típus"
+msgstr "Lejátszás típusa"
 
 msgctxt "#30201"
 msgid "Unable to connect to server"
@@ -910,11 +910,11 @@ msgstr "Tartalmazzon embereket"
 
 msgctxt "#30182"
 msgid "Include media stream info"
-msgstr "Tartalmazza a médiaadatfolyam adatait"
+msgstr "Tartalmazza a média adatfolyamának adatait"
 
 msgctxt "#30180"
 msgid "Select User"
-msgstr "Felhasználó választás"
+msgstr "Felhasználóválasztás"
 
 msgctxt "#30169"
 msgid "Address: "
@@ -926,11 +926,11 @@ msgstr "Kiválasztott szerver címe"
 
 msgctxt "#30166"
 msgid "Select Server"
-msgstr "Szerver Kiválasztás"
+msgstr "Szerver kiválasztása"
 
 msgctxt "#30163"
 msgid "Add (cc) if subtitle is available"
-msgstr "Adja hozzá (cc)-t, ha van felirat"
+msgstr "(cc) hozzáadása, ha felirat elérhető"
 
 msgctxt "#30139"
 msgid "No Media Type Set"
@@ -970,11 +970,11 @@ msgstr "Felület"
 
 msgctxt "#30092"
 msgid "Warning: This action will delete the media files from the server."
-msgstr "Figyelmeztetés: Ez a művelet törli a médiafájlokat a szerverről."
+msgstr "Figyelem: Ez a művelet törli a médiafájlokat a szerverről."
 
 msgctxt "#30091"
 msgid "Confirm delete?"
-msgstr "Törlés jóváhagyása?"
+msgstr "Biztosan törlöd?"
 
 msgctxt "#30063"
 msgid "N/A"
@@ -1022,7 +1022,7 @@ msgstr "Haladó"
 
 msgctxt "#30021"
 msgid "Show all episodes item"
-msgstr "Az összes epizód megjelenítése"
+msgstr "Összes epizód megjelenítése"
 
 msgctxt "#30019"
 msgid "Filtered episode name format"
@@ -1030,15 +1030,15 @@ msgstr "Szűrt epizódnév-formátum"
 
 msgctxt "#30018"
 msgid "Number of items to show in filtered lists"
-msgstr "A szűrt listákban megjelenítendő elemek száma"
+msgstr "Szűrt listákban megjelenítendő elemek száma"
 
 msgctxt "#30017"
 msgid "Show connected clients"
-msgstr "A csatlakoztatott kliensek megjelenítése"
+msgstr "Csatlakoztatott kliensek megjelenítése"
 
 msgctxt "#30016"
 msgid "Device display name"
-msgstr "Az eszköz megjelenítendő neve"
+msgstr "Az eszköz megjelenített neve"
 
 msgctxt "#30015"
 msgid "Log timing data"
@@ -1058,7 +1058,7 @@ msgstr "[Helyi szerver észlelése]"
 
 msgctxt "#30010"
 msgid "Number of performance profiles to capture"
-msgstr "A rögzítendő teljesítményprofilok száma"
+msgstr "Rögzítendő teljesítményprofilok száma"
 
 msgctxt "#30008"
 msgid "Samba password"
@@ -1130,7 +1130,7 @@ msgstr "Alapértelmezett"
 
 msgctxt "#30225"
 msgid "Interface Mode"
-msgstr "Interfész mód"
+msgstr "Felület mód"
 
 msgctxt "#30227"
 msgid "Simple"
@@ -1138,7 +1138,7 @@ msgstr "Egyszerű"
 
 msgctxt "#30242"
 msgid "Force transcode av1"
-msgstr "av1 transzkódolás kényszerítése"
+msgstr "AV1 átkódolás kényszerítése"
 
 msgctxt "#30450"
 msgid "Next Up Rewatching"
@@ -1239,4 +1239,8 @@ msgstr "Várakozás az azonositásra… ({}/{})"
 
 msgctxt "#30681"
 msgid "Quick Connect authentication failed. Please try again."
-msgstr "Gyors kapcsolódási azonosítás sikertelen. Kérjuk próbálja újra."
+msgstr "Gyors kapcsolódási azonosítás sikertelen. Kérjuk próbáld újra."
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "A Quick Connect időtúllépés miatt megszakadt. Kérjük, próbáld újra."
