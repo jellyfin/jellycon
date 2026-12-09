@@ -119,7 +119,7 @@ def main_entry_point():
     elif mode == "CLONE_SKIN":
         clone_default_skin()
     elif mode == "SHOW_INFO":
-        log.debug("SHOW_INFO called with params: {0}", params)
+        log.debug("SHOW_INFO called with params: {0}".format(params))
         show_info_dialog(params)
     elif mode == "SHOW_SETTINGS":
         __addon__.openSettings()

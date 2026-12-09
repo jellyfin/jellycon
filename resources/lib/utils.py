@@ -147,7 +147,7 @@ def translate_string(string_id):
         addon = xbmcaddon.Addon()
         return py2_encode(addon.getLocalizedString(string_id))
     except Exception as e:
-        log.error('Failed String Load: {0} ({1})', string_id, e)
+        log.error('Failed String Load: {0} ({1})'.format(string_id, e))
         return str(string_id)
 
 
