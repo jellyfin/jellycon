@@ -13,6 +13,28 @@ from .lazylogger import LazyLogger
 
 log = LazyLogger(__name__)
 
+DEFAULT_HTTP_TIMEOUT = 60
+
+
+def get_timeout_setting(setting_id, fallback=DEFAULT_HTTP_TIMEOUT):
+    '''
+    Read a timeout in seconds from the addon settings.  Returns the
+    fallback if the setting is empty, invalid or not a positive number.
+    A new Addon instance is used so changes made while the service is
+    running are picked up.
+    '''
+    try:
+        value = int(float(xbmcaddon.Addon().getSetting(setting_id)))
+    except Exception:
+        return fallback
+    if value <= 0:
+        return fallback
+    return value
+
+
+def get_http_timeout():
+    return get_timeout_setting('http_timeout')
+
 
 class API:
     def __init__(self, server=None, user_id=None, token=None):
@@ -55,20 +77,27 @@ class API:
             response_data = {}
         return response_data
 
-    def post(self, url, payload={}):
+    def post(self, url, payload={}, timeout=None, raise_timeout=False):
         if 'Authorization' not in self.headers or self.token not in self.headers:
             self.create_headers(True)
 
         url = '{}{}'.format(self.server, url)
 
+        if timeout is None:
+            timeout = (5, get_http_timeout())
+
         try:
-            r = requests.post(url, json=payload, headers=self.headers, verify=self.verify_cert, timeout=5)
+            r = requests.post(url, json=payload, headers=self.headers, verify=self.verify_cert, timeout=timeout)
             r.raise_for_status()
             try:
                 # Much faster on low power devices, see above comment
                 response_data = json.loads(r.text)
             except ValueError:
                 response_data = r.json()
+        except requests.exceptions.Timeout:
+            if raise_timeout:
+                raise
+            response_data = {}
         except Exception:
             response_data = {}
         return response_data
@@ -182,7 +211,7 @@ class API:
                                   "PlayMediaSource"]
         }
 
-        self.post(url, data)
+        self.post(url, data, timeout=5)
 
     def speedtest(self, test_data_size):
         self.create_headers()

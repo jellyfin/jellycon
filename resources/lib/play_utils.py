@@ -1055,7 +1055,7 @@ def send_progress():
     log.debug("Sending POST progress started: {0}".format(postdata))
 
     url = "/Sessions/Playing/Progress"
-    api.post(url, postdata)
+    api.post(url, postdata, timeout=5)
 
 
 def get_volume():
@@ -1416,7 +1416,7 @@ class Service(xbmc.Player):
         log.debug("Sending POST play started: {0}".format(postdata))
 
         url = "/Sessions/Playing"
-        api.post(url, postdata)
+        api.post(url, postdata, timeout=5)
 
         home_screen = HomeWindow()
         home_screen.set_property("currently_playing_id", str(jellyfin_item_id))
@@ -1766,4 +1766,4 @@ def report_stopped_playback(data):
         if livestream_id:
             postdata['LiveStreamId'] = livestream_id
 
-        api.post(url, postdata)
+        api.post(url, postdata, timeout=5)
