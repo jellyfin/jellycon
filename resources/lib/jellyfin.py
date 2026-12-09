@@ -36,6 +36,14 @@ def get_http_timeout():
     return get_timeout_setting('http_timeout')
 
 
+def get_playback_start_timeout():
+    '''
+    Read timeout for the PlaybackInfo request when starting playback.
+    0 (the default) means use the general HTTP timeout.
+    '''
+    return get_timeout_setting('playback_start_timeout', get_http_timeout())
+
+
 class API:
     def __init__(self, server=None, user_id=None, token=None):
         self.server = server

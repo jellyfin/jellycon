@@ -14,9 +14,10 @@ import xbmcgui
 import xbmcaddon
 import xbmcvfs
 import xbmcplugin
+import requests
 from six.moves.urllib.parse import urlencode
 
-from .jellyfin import api
+from .jellyfin import api, get_playback_start_timeout
 from .lazylogger import LazyLogger
 from .dialogs import ResumeDialog
 from .utils import send_event_notification, convert_size, get_device_id, translate_string, load_user_details, translate_path, get_jellyfin_url, download_external_sub, get_bitrate
@@ -46,8 +47,9 @@ def play_all_files(items, play_items=True):
 
         item_id = item.get("Id")
 
-        # get playback info
-        playback_info = get_item_playback_info(item_id, False)
+        # get playback info, don't show the busy dialog over an already playing item
+        show_busy = not play_items or playlist.size() == 0
+        playback_info = get_item_playback_info(item_id, False, show_busy)
         if playback_info is None:
             log.debug("playback_info was None, could not get MediaSources so can not play!")
             return
@@ -146,7 +148,7 @@ def add_to_playlist(play_info):
         return
 
     # get playback info
-    playback_info = get_item_playback_info(item_id, False)
+    playback_info = get_item_playback_info(item_id, False, not xbmc.Player().isPlaying())
     if playback_info is None:
         log.debug("playback_info was None, could not get MediaSources so can not play!")
         return
@@ -511,10 +513,13 @@ def play_file(play_info):
     if play_cinema_intros and seek_time == 0:
         intro_items = get_playback_intros(item_id)
 
+    intro_playlist = None
     if len(intro_items) > 0:
-        playlist = play_all_files(intro_items, play_items=False)
-        playlist.add(playurl, list_item)
-        player.play(playlist)
+        intro_playlist = play_all_files(intro_items, play_items=False)
+
+    if intro_playlist is not None:
+        intro_playlist.add(playurl, list_item)
+        player.play(intro_playlist)
     else:
         if len(sys.argv) > 1 and int(sys.argv[1]) > 0:
             # Play from info menu
@@ -1547,7 +1552,7 @@ class PlaybackService(xbmc.Monitor):
             xbmc.executebuiltin("RunScript(plugin.video.jellycon,0,?mode=CHANGE_USER)")
 
 
-def get_item_playback_info(item_id, force_transcode):
+def get_item_playback_info(item_id, force_transcode, show_busy=True):
 
     filtered_codecs = []
     if settings.getSetting("force_transcode_h265") == "true":
@@ -1726,8 +1731,34 @@ def get_item_playback_info(item_id, force_transcode):
 
     log.debug("PlaybackInfo : {0}".format(url))
     log.debug("PlaybackInfo : {0}".format(profile))
-    play_info_result = api.post(url, playback_info)
+    read_timeout = get_playback_start_timeout()
+    # The server can take a while to answer (e.g. probing remote media), show it's busy
+    timed_out = False
+    if show_busy:
+        xbmc.executebuiltin("ActivateWindow(busydialognocancel)")
+    try:
+        play_info_result = api.post(url, playback_info, timeout=(5, read_timeout), raise_timeout=True)
+    except requests.exceptions.Timeout:
+        play_info_result = None
+        timed_out = True
+    finally:
+        if show_busy:
+            xbmc.executebuiltin("Dialog.Close(busydialognocancel)")
     log.debug("PlaybackInfo : {0}".format(play_info_result))
+
+    if timed_out:
+        log.error("PlaybackInfo request for item {0} timed out after {1} seconds".format(item_id, read_timeout))
+        xbmcgui.Dialog().notification(translate_string(30316),
+                                      translate_string(30684),
+                                      icon="special://home/addons/plugin.video.jellycon/icon.png")
+        return None
+
+    if not play_info_result or (play_info_result.get("ErrorCode") is None and not play_info_result.get("MediaSources")):
+        log.error("PlaybackInfo request for item {0} returned no MediaSources".format(item_id))
+        xbmcgui.Dialog().notification(translate_string(30316),
+                                      translate_string(30685),
+                                      icon="special://home/addons/plugin.video.jellycon/icon.png")
+        return None
 
     return play_info_result
 
