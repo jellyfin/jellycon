@@ -1240,3 +1240,15 @@ msgstr "Quick Connect authentication failed. Please try again."
 msgctxt "#30682"
 msgid "Quick Connect timed out. Please try again."
 msgstr "Quick Connect timed out. Please try again."
+
+msgctxt "#30683"
+msgid "Playback start timeout seconds (0 = HTTP timeout)"
+msgstr "Playback start timeout seconds (0 = HTTP timeout)"
+
+msgctxt "#30684"
+msgid "Server did not answer in time"
+msgstr "Server did not answer in time"
+
+msgctxt "#30685"
+msgid "Could not get playback info from server"
+msgstr "Could not get playback info from server"

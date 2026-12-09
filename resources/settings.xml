@@ -154,6 +154,7 @@
 
 		<setting id="deviceName" type="text" label="30016" default="JellyCon" visible="true" enable="true" />
 		<setting id="http_timeout" type="slider" label="30416" default="60" range="5,1,300" option="int" visible="true" />
+		<setting id="playback_start_timeout" type="slider" label="30683" default="0" range="0,1,300" option="int" visible="true" />
 		<setting id="profile_count" type="slider" label="30010" default="0" range="0,1,20" option="int" visible="true" />
 		<setting id="log_debug" type="bool" label="30027" default="false" visible="true" enable="true" />
 		<setting id="log_timing" type="bool" label="30015" default="false" visible="true" enable="true" />
