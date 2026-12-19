@@ -178,7 +178,7 @@ class API:
                                   "SetVolume",
                                   "PlayNext",
                                   "Play",
-                                  "Playstate",
+                                  "PlayState",
                                   "PlayMediaSource"]
         }
 
