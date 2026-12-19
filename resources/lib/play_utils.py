@@ -75,8 +75,6 @@ def play_all_files(items, play_items=True):
         playback_type_string = "DirectPlay"
         if playback_type == "2":
             playback_type_string = "Transcode"
-        elif playback_type == "1":
-            playback_type_string = "DirectStream"
 
         # add the playback type into the overview
         if item.get("Overview", None) is not None:
@@ -174,8 +172,6 @@ def add_to_playlist(play_info):
     playback_type_string = "DirectPlay"
     if playback_type == "2":
         playback_type_string = "Transcode"
-    elif playback_type == "1":
-        playback_type_string = "DirectStream"
 
     # add the playback type into the overview
     if item.get("Overview", None) is not None:
@@ -439,8 +435,6 @@ def play_file(play_info):
     playback_type_string = "DirectPlay"
     if playback_type == "2":
         playback_type_string = "Transcode"
-    elif playback_type == "1":
-        playback_type_string = "DirectStream"
 
     # add the playback type into the overview
     if result.get("Overview", None) is not None:
