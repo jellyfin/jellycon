@@ -19,7 +19,10 @@ from six.moves.urllib.parse import urlencode
 from .jellyfin import api
 from .lazylogger import LazyLogger
 from .dialogs import ResumeDialog
-from .utils import send_event_notification, convert_size, get_device_id, translate_string, load_user_details, translate_path, get_jellyfin_url, download_external_sub, get_bitrate
+from .utils import (
+    send_event_notification, convert_size, get_device_id, translate_string, load_user_details,
+    translate_path, get_jellyfin_url, download_external_sub, get_bitrate, kodi_version
+)
 from .kodi_utils import HomeWindow
 from .datamanager import clear_old_cache_data
 from .item_functions import extract_item_info, add_gui_item, get_art
@@ -960,7 +963,9 @@ def external_subs(media_source, list_item, item_id):
             if language and stream['IsForced']:
                 language = '{}.forced'.format(language)
             if language and stream['IsHearingImpaired']:
-                language = '{}.SDH'.format(language)
+                # Kodi 22 parses SDH as a language code (Southern Kurdish).
+                flag = 'impaired' if kodi_version() >= 22 else 'SDH'
+                language = '{}.{}'.format(language, flag)
             codec = stream.get('Codec', '')
 
             url = '{}{}'.format(server, stream.get('DeliveryUrl'))
