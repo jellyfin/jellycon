@@ -47,7 +47,8 @@ class IntroSkipperService(threading.Thread):
             if player.isPlaying():
                 play_data = get_playing_data()
                 item_id = play_data.get("item_id", None)
-                if item_id is not None:
+                # The duration is 0 until the stream has been opened
+                if item_id is not None and play_data.get("duration"):
                     log.debug("SkipService: playing item is from jellyfin : {0}".format(item_id))
 
                     log.debug("SkipService: segments : {0}".format(segments))
