@@ -4,6 +4,7 @@ from __future__ import (
 
 import os
 import threading
+import time
 
 import xbmc
 import xbmcaddon
@@ -18,6 +19,9 @@ from .dialogs import SkipDialog
 from .play_utils import get_playing_data
 
 log = LazyLogger(__name__)
+
+# How long Up Next gets to open once playback is in the credits (seconds)
+UPNEXT_GRACE = 4
 
 
 class IntroSkipperService(threading.Thread):
@@ -66,7 +70,7 @@ class IntroSkipperService(threading.Thread):
                         segment_type = segment.get("Type")
                         dialog = skip_dialog.get(segment_type, None)
                         log.debug("SkipService: dialog is: {}".format(dialog))
-                        skip_dialog[segment_type] = self.handle_dialog(plugin_path_real, dialog, item_id, current_ticks, player, segment)
+                        skip_dialog[segment_type] = self.handle_dialog(plugin_path_real, dialog, item_id, current_ticks, player, play_data, segment)
 
             else:
                 playing_item_id = None
@@ -79,7 +83,7 @@ class IntroSkipperService(threading.Thread):
 
             xbmc.sleep(200)
 
-    def handle_dialog(self, plugin_path_real: str, dialog: SkipDialog, item_id: str, current_ticks: float, player: xbmc.Player, segment: dict):
+    def handle_dialog(self, plugin_path_real: str, dialog: SkipDialog, item_id: str, current_ticks: float, player: xbmc.Player, play_data: dict, segment: dict):
         segment_type = segment.get("Type")
         skip_action = get_setting_skip_action(segment_type)
 
@@ -104,7 +108,17 @@ class IntroSkipperService(threading.Thread):
             # Checks if segment is playing
             is_segment = current_ticks >= dialog.start and current_ticks <= dialog.end
 
-            if skip_action == "1" and is_segment:
+            if not is_segment:
+                dialog.entered_at = None
+            elif segment_type == "Outro":
+                if dialog.entered_at is None:
+                    dialog.entered_at = time.monotonic()
+                if xbmcgui.Window(10000).getProperty("service.upnext.dialog") == "true":
+                    dialog.has_been_dismissed_or_skipped = True
+                elif play_data.get("credits_by_upnext") and time.monotonic() - dialog.entered_at < UPNEXT_GRACE:
+                    is_segment = False
+
+            if skip_action == "1" and is_segment and not dialog.has_been_dismissed_or_skipped:
                 log.debug("SkipService: {0} is set to automatic skip, skipping segment".format(segment_type))
                 # If auto skip is enabled, skips to semgent ends automatically
                 player.seekTime(ticks_to_seconds(dialog.end))

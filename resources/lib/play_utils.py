@@ -19,7 +19,7 @@ from six.moves.urllib.parse import urlencode
 from .jellyfin import api
 from .lazylogger import LazyLogger
 from .dialogs import ResumeDialog
-from .utils import send_event_notification, convert_size, get_device_id, translate_string, load_user_details, translate_path, get_jellyfin_url, download_external_sub, get_bitrate
+from .utils import send_event_notification, ticks_to_seconds, convert_size, get_device_id, translate_string, load_user_details, translate_path, get_jellyfin_url, download_external_sub, get_bitrate
 from .kodi_utils import HomeWindow
 from .datamanager import clear_old_cache_data
 from .item_functions import extract_item_info, add_gui_item, get_art
@@ -30,6 +30,9 @@ from .playnext import PlayNextDialog
 
 log = LazyLogger(__name__)
 settings = xbmcaddon.Addon()
+
+# Credits ending less than this before the end of the file have nothing after them (seconds)
+CREDITS_END_MARGIN = 15
 
 
 def play_all_files(items, play_items=True):
@@ -490,7 +493,9 @@ def play_file(play_info):
     if result.get('Type') == 'Episode':
         next_episode = get_next_episode(result)
         data["next_episode"] = next_episode
-        send_next_episode_details(result, next_episode)
+        credits_start = get_credits_start(result) if next_episode else None
+        data["credits_by_upnext"] = credits_start is not None
+        send_next_episode_details(result, next_episode, credits_start)
 
     # We need the livestream id to properly delete encodings
     if result.get("Type", "") in ["Program", "TvChannel"]:
@@ -644,7 +649,20 @@ def get_next_episode(item):
     return None
 
 
-def send_next_episode_details(item, next_episode):
+def get_credits_start(item):
+    if (xbmcaddon.Addon().getSetting("credit_skipper_action") == "2"
+            or not xbmc.getCondVisibility("System.AddonIsEnabled(service.upnext)")):
+        return None
+    duration = ticks_to_seconds(item.get("RunTimeTicks") or 0)
+    for segment in get_media_segments(item.get("Id")):
+        start, end = segment.get("StartTicks"), segment.get("EndTicks")
+        if (segment.get("Type") == "Outro" and start and end and duration
+                and duration - ticks_to_seconds(end) < CREDITS_END_MARGIN):
+            return int(ticks_to_seconds(start))
+    return None
+
+
+def send_next_episode_details(item, next_episode, credits_start=None):
     if next_episode is None:
         log.debug("No next episode")
         return
@@ -705,6 +723,9 @@ def send_next_episode_details(item, next_episode):
             "force_transcode": False
         }
     }
+    if credits_start is not None:
+        # Up Next opens at this position instead of a fixed time before the end
+        next_info["notification_offset"] = credits_start
     send_event_notification("upnext_data", next_info, True)
 
 
