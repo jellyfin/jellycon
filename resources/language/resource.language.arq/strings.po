@@ -1,2 +1,1240 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.12.2\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-25 04:50+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
+"Language-Team: Arabic (Algerian) <https://translate.jellyfin.org/projects/"
+"jellycon/jellycon/arq/>\n"
+"Language: arq\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? "
+"2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) "
+"? 4 : 5))));\n"
+
+msgctxt "#30000"
+msgid "Host"
+msgstr "المضيف"
+
+msgctxt "#30001"
+msgid "Port"
+msgstr "المنفذ"
+
+msgctxt "#30003"
+msgid "Verify HTTPS certificate"
+msgstr "تحقق من شهادة HTTPS"
+
+msgctxt "#30005"
+msgid "Username"
+msgstr "اسم المستخدم"
+
+msgctxt "#30006"
+msgid "Password"
+msgstr "كلمة السر"
+
+msgctxt "#30007"
+msgid "Samba username"
+msgstr "اسم مستخدم Samba"
+
+msgctxt "#30008"
+msgid "Samba password"
+msgstr "كلمة سر Samba"
+
+msgctxt "#30010"
+msgid "Number of performance profiles to capture"
+msgstr "عدد ملفات الأداء اللي لازم تتسجل"
+
+msgctxt "#30011"
+msgid "[Detect local server]"
+msgstr "[اكتشف السيرفر المحلي]"
+
+msgctxt "#30012"
+msgid "[Change user]"
+msgstr "[بدّل المستخدم]"
+
+msgctxt "#30014"
+msgid "Jellyfin"
+msgstr "Jellyfin"
+
+msgctxt "#30015"
+msgid "Log timing data"
+msgstr "سجّل بيانات التوقيت"
+
+msgctxt "#30016"
+msgid "Device display name"
+msgstr "اسم عرض الجهاز"
+
+msgctxt "#30017"
+msgid "Show connected clients"
+msgstr "ورّي العملاء المتصلين"
+
+msgctxt "#30018"
+msgid "Number of items to show in filtered lists"
+msgstr "عدد العناصر اللي تتعرض في القوائم المفلترة"
+
+msgctxt "#30019"
+msgid "Filtered episode name format"
+msgstr "صيغة اسم الحلقة المفلترة"
+
+msgctxt "#30020"
+msgid "Flatten single season"
+msgstr "دمج الموسم الواحد"
+
+msgctxt "#30021"
+msgid "Show all episodes item"
+msgstr "ورّي عنصر كل الحلقات"
+
+msgctxt "#30022"
+msgid "Advanced"
+msgstr "متقدم"
+
+msgctxt "#30023"
+msgid "Hide unwatched episode details"
+msgstr "خبّي تفاصيل الحلقات اللي ما شفتيهاش"
+
+msgctxt "#30024"
+msgid "Username:"
+msgstr "اسم المستخدم:"
+
+msgctxt "#30025"
+msgid "Password:"
+msgstr "كلمة السر:"
+
+msgctxt "#30026"
+msgid "Widget item select action"
+msgstr "إجراء اختيار عنصر الودجت"
+
+msgctxt "#30027"
+msgid "Enable debug logging"
+msgstr "فعّل تسجيل التصحيح"
+
+msgctxt "#30044"
+msgid "Incorrect Username/Password"
+msgstr "اسم المستخدم أو كلمة السر غالطين"
+
+msgctxt "#30045"
+msgid "Username not found"
+msgstr "اسم المستخدم ما لقيناهش"
+
+msgctxt "#30052"
+msgid "Deleting"
+msgstr "جاري الحذف"
+
+msgctxt "#30053"
+msgid "Waiting for server to delete"
+msgstr "راه يستنى السيرفر يحذف"
+
+msgctxt "#30063"
+msgid "N/A"
+msgstr "غير متوفر"
+
+msgctxt "#30091"
+msgid "Confirm delete?"
+msgstr "تأكد من الحذف؟"
+
+msgctxt "#30092"
+msgid "Warning: This action will delete the media files from the server."
+msgstr "تحذير: هاد الإجراء راح يحذف ملفات الوسائط من السيرفر."
+
+msgctxt "#30110"
+msgid "Interface"
+msgstr "الواجهة"
+
+msgctxt "#30111"
+msgid "Services"
+msgstr "الخدمات"
+
+msgctxt "#30112"
+msgid "Loading Content"
+msgstr "جاري تحميل المحتوى"
+
+msgctxt "#30113"
+msgid "Retrieving Data"
+msgstr "جاري جلب البيانات"
+
+msgctxt "#30114"
+msgid "Jump back seconds"
+msgstr "ارجع لور بالثواني"
+
+msgctxt "#30116"
+msgid "Add unwatched counts to names"
+msgstr "زيد عدد اللي ما شفتيهاش للأسماء"
+
+msgctxt "#30118"
+msgid "Add resume percent to names"
+msgstr "زيد نسبة المتابعة للأسماء"
+
+msgctxt "#30120"
+msgid "Show load progress"
+msgstr "ورّي تقدم التحميل"
+
+msgctxt "#30121"
+msgid "On resume"
+msgstr "عند الاستئناف"
+
+msgctxt "#30125"
+msgid "Done"
+msgstr "تم"
+
+msgctxt "#30126"
+msgid "Processing Item : "
+msgstr "جاري معالجة العنصر :"
+
+msgctxt "#30135"
+msgid "Error"
+msgstr "خطأ"
+
+msgctxt "#30139"
+msgid "No Media Type Set"
+msgstr "ما تم تحديد نوع الوسائط"
+
+msgctxt "#30163"
+msgid "Add (cc) if subtitle is available"
+msgstr "زيد (cc) إذا الترجمة متوفرة"
+
+msgctxt "#30166"
+msgid "Select Server"
+msgstr "اختر السيرفر"
+
+msgctxt "#30167"
+msgid "Selected Server Address"
+msgstr "عنوان السيرفر المختار"
+
+msgctxt "#30169"
+msgid "Address: "
+msgstr "العنوان:"
+
+msgctxt "#30180"
+msgid "Select User"
+msgstr "اختر المستخدم"
+
+msgctxt "#30181"
+msgid "Include plot"
+msgstr "ضمّن القصة"
+
+msgctxt "#30182"
+msgid "Include media stream info"
+msgstr "ضمّن معلومات بث الوسائط"
+
+msgctxt "#30183"
+msgid "Include people"
+msgstr "ضمّن الأشخاص"
+
+msgctxt "#30200"
+msgid "URL error"
+msgstr "خطأ في الرابط"
+
+msgctxt "#30201"
+msgid "Unable to connect to server"
+msgstr "ما قدرناش نتصلو بالسيرفر"
+
+msgctxt "#30206"
+msgid "Playback type"
+msgstr "نوع التشغيل"
+
+msgctxt "#30207"
+msgid "Playback"
+msgstr "التشغيل"
+
+msgctxt "#30208"
+msgid "Max stream bitrate (Kbits)"
+msgstr "أقصى معدل بت للبث (Kbits)"
+
+msgctxt "#30209"
+msgid "File direct path"
+msgstr "المسار المباشر للملف"
+
+msgctxt "#30210"
+msgid "HTTP direct stream"
+msgstr "بث HTTP مباشر"
+
+msgctxt "#30211"
+msgid "Transcode options"
+msgstr "خيارات التحويل"
+
+msgctxt "#30212"
+msgid "Video max width"
+msgstr "أقصى عرض للفيديو"
+
+msgctxt "#30213"
+msgid "Video force 8 bit"
+msgstr "فرض 8 بت للفيديو"
+
+msgctxt "#30214"
+msgid "Events"
+msgstr "الأحداث"
+
+msgctxt "#30215"
+msgid "On playback stop (100% = disabled)"
+msgstr "عند إيقاف التشغيل (100% = معطّل)"
+
+msgctxt "#30216"
+msgid "Item Details"
+msgstr "تفاصيل العنصر"
+
+msgctxt "#30217"
+msgid "Prompt to delete episode after %"
+msgstr "اسأل على حذف الحلقة بعد %"
+
+msgctxt "#30218"
+msgid "Play next episode after %"
+msgstr "شغّل الحلقة اللي بعدها بعد %"
+
+msgctxt "#30219"
+msgid " - Prompt before play"
+msgstr "- اسأل قبل التشغيل"
+
+msgctxt "#30220"
+msgid "Prompt to delete movie after %"
+msgstr "اسأل على حذف الفيلم بعد %"
+
+msgctxt "#30222"
+msgid "Item Layout"
+msgstr "تخطيط العناصر"
+
+msgctxt "#30223"
+msgid "Page Size and Filtering"
+msgstr "حجم الصفحة والفلترة"
+
+msgctxt "#30224"
+msgid "Interaction"
+msgstr "التفاعل"
+
+msgctxt "#30225"
+msgid "Interface Mode"
+msgstr "نمط الواجهة"
+
+msgctxt "#30226"
+msgid "Default"
+msgstr "افتراضي"
+
+msgctxt "#30227"
+msgid "Simple"
+msgstr "بسيط"
+
+msgctxt "#30229"
+msgid "TV Shows"
+msgstr "المسلسلات"
+
+msgctxt "#30231"
+msgid "Movies"
+msgstr "الأفلام"
+
+msgctxt "#30235"
+msgid "Episodes"
+msgstr "الحلقات"
+
+msgctxt "#30236"
+msgid "Force transcode h265 (hevc)"
+msgstr "فرض تحويل h265 (hevc)"
+
+msgctxt "#30237"
+msgid "Start from beginning"
+msgstr "ابدا من الأول"
+
+msgctxt "#30238"
+msgid "Playback stream options"
+msgstr "خيارات بث التشغيل"
+
+msgctxt "#30239"
+msgid "Force transcode mpeg2"
+msgstr "فرض تحويل ترميز mpeg2"
+
+msgctxt "#30240"
+msgid "Force transcode msmpeg4v3 (divx)"
+msgstr "فرض تحويل ترميز msmpeg4v3 (divx)"
+
+msgctxt "#30241"
+msgid "Force transcode mpeg4"
+msgstr "فرض تحويل ترميز mpeg4"
+
+msgctxt "#30242"
+msgid "Force transcode av1"
+msgstr "فرض تحويل ترميز av1"
+
+msgctxt "#30246"
+msgid "Search"
+msgstr "بحث"
+
+msgctxt "#30247"
+msgid "Custom Widget Content"
+msgstr "محتوى الودجت المخصص"
+
+msgctxt "#30250"
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgctxt "#30251"
+msgid "Movies - Genres"
+msgstr "أفلام - أنواع"
+
+msgctxt "#30252"
+msgid "Movies - A-Z"
+msgstr "أفلام - أ-ي"
+
+msgctxt "#30254"
+msgid "Show add-on settings"
+msgstr "إظهار إعدادات الإضافة"
+
+msgctxt "#30255"
+msgid "TV Shows - A-Z"
+msgstr "مسلسلات - أ-ي"
+
+msgctxt "#30256"
+msgid "Movies"
+msgstr "أفلام"
+
+msgctxt "#30257"
+msgid "Movies - Recently Added"
+msgstr "أفلام - أُضيفت مؤخراً"
+
+msgctxt "#30258"
+msgid "Movies - In Progress"
+msgstr "أفلام - قيد المشاهدة"
+
+msgctxt "#30259"
+msgid "Movies - Favorites"
+msgstr "أفلام - المفضلة"
+
+msgctxt "#30260"
+msgid "BoxSets"
+msgstr "مجموعات"
+
+msgctxt "#30261"
+msgid "TV Shows"
+msgstr "مسلسلات"
+
+msgctxt "#30262"
+msgid "TV Shows - Favorites"
+msgstr "مسلسلات - المفضلة"
+
+msgctxt "#30263"
+msgid "Episodes - Recently Added"
+msgstr "حلقات - أُضيفت مؤخراً"
+
+msgctxt "#30264"
+msgid "Episodes - In Progress"
+msgstr "حلقات - قيد المشاهدة"
+
+msgctxt "#30265"
+msgid "Episodes - Next Up"
+msgstr "حلقات - التالية"
+
+msgctxt "#30266"
+msgid "Movies - Pages"
+msgstr "أفلام - صفحات"
+
+msgctxt "#30267"
+msgid " - In Progress"
+msgstr "- قيد المشاهدة"
+
+msgctxt "#30268"
+msgid " - Recently Added"
+msgstr "- أُضيفت مؤخراً"
+
+msgctxt "#30269"
+msgid "Movies - Random"
+msgstr "أفلام - عشوائية"
+
+msgctxt "#30270"
+msgid "Mark Watched"
+msgstr "تحديد كمُشاهد"
+
+msgctxt "#30271"
+msgid "Mark Unwatched"
+msgstr "تحديد كغير مُشاهد"
+
+msgctxt "#30272"
+msgid "Set Favourite"
+msgstr "إضافة للمفضلة"
+
+msgctxt "#30273"
+msgid "Unset Favourite"
+msgstr "إزالة من المفضلة"
+
+msgctxt "#30274"
+msgid "Delete"
+msgstr "حذف"
+
+msgctxt "#30275"
+msgid "Force Transcode"
+msgstr "فرض تحويل الترميز"
+
+msgctxt "#30276"
+msgid "Extra Resume Prompt Detected"
+msgstr "تم اكتشاف طلب استئناف إضافي"
+
+msgctxt "#30277"
+msgid "JellyCon needs to prompt for resume on partily played items, Kodi can also prompt, this can cause a double prompt. Do you want to remove the double prompt?"
+msgstr ""
+"JellyCon يحتاج لطلب الاستئناف على العناصر المشاهدة جزئياً، وKodi يمكنه أيضاً "
+"الطلب، وهذا قد يسبب طلب مزدوج. هل تريد إزالة الطلب المزدوج؟"
+
+msgctxt "#30278"
+msgid " - Next Up"
+msgstr "- التالية"
+
+msgctxt "#30279"
+msgid "TV Shows - Unwatched"
+msgstr "مسلسلات - غير مُشاهدة"
+
+msgctxt "#30280"
+msgid "Missing Title"
+msgstr "العنوان مفقود"
+
+msgctxt "#30281"
+msgid "Refresh Cached Images"
+msgstr "تحديث الصور المخزنة مؤقتاً"
+
+msgctxt "#30282"
+msgid "No Jellyfin servers detected on your local network."
+msgstr "ما تم اكتشاف حتى سيرفر Jellyfin في الشبكة المحلية تاعك."
+
+msgctxt "#30283"
+msgid "Play Next Episode?"
+msgstr "تشغيل الحلقة التالية؟"
+
+msgctxt "#30285"
+msgid " - Unwatched"
+msgstr "- غير مُشاهدة"
+
+msgctxt "#30286"
+msgid "Movies - Unwatched"
+msgstr "أفلام - غير مُشاهدة"
+
+msgctxt "#30287"
+msgid "TV Shows - Latest"
+msgstr "مسلسلات - الأحدث"
+
+msgctxt "#30288"
+msgid " - Latest"
+msgstr "- الأحدث"
+
+msgctxt "#30289"
+msgid "TV Shows - Genres"
+msgstr "مسلسلات - أنواع"
+
+msgctxt "#30290"
+msgid "All"
+msgstr "الكل"
+
+msgctxt "#30291"
+msgid "Select Audio Stream"
+msgstr "اختر مسار الصوت"
+
+msgctxt "#30292"
+msgid "Select Subtitle Stream"
+msgstr "اختر مسار الترجمة"
+
+msgctxt "#30293"
+msgid "Cache images"
+msgstr "تخزين الصور مؤقتاً"
+
+msgctxt "#30294"
+msgid "Notice"
+msgstr "ملاحظة"
+
+msgctxt "#30295"
+msgid "To use this feature you need HTTP control enabled"
+msgstr "باش تستعمل هذي الميزة لازم تفعّل التحكم عبر HTTP"
+
+msgctxt "#30296"
+msgid "Delete"
+msgstr "حذف"
+
+msgctxt "#30297"
+msgid "Delete unused images?"
+msgstr "حذف الصور غير المستعملة؟"
+
+msgctxt "#30298"
+msgid "Deleting Kodi Images"
+msgstr "حذف صور Kodi"
+
+msgctxt "#30299"
+msgid "Cache Images"
+msgstr "تخزين الصور مؤقتاً"
+
+msgctxt "#30300"
+msgid "Cache all Jellyfin images as local Kodi images?"
+msgstr "تخزين كل صور Jellyfin كصور Kodi محلية؟"
+
+msgctxt "#30301"
+msgid "Caching Images"
+msgstr "جاري تخزين الصور مؤقتاً"
+
+msgctxt "#30302"
+msgid "Existing images : "
+msgstr "الصور الموجودة :"
+
+msgctxt "#30303"
+msgid "Missing Jellyfin images : "
+msgstr "صور Jellyfin المفقودة :"
+
+msgctxt "#30304"
+msgid "Cached Jellyfin images : "
+msgstr "صور Jellyfin المخزنة مؤقتاً :"
+
+msgctxt "#30305"
+msgid "Not Found"
+msgstr "غير موجود"
+
+msgctxt "#30306"
+msgid "Playback starting"
+msgstr "بدء التشغيل"
+
+msgctxt "#30307"
+msgid "Play Trailer"
+msgstr "تشغيل الإعلان"
+
+msgctxt "#30308"
+msgid "Select Trailer"
+msgstr "اختر الإعلان"
+
+msgctxt "#30309"
+msgid "Select Media Source"
+msgstr "اختر مصدر الوسائط"
+
+msgctxt "#30310"
+msgid "Enable Jellyfin remote control"
+msgstr "تفعيل التحكم عن بعد في Jellyfin"
+
+msgctxt "#30311"
+msgid "Library - "
+msgstr "المكتبة -"
+
+msgctxt "#30312"
+msgid "All - "
+msgstr "الكل -"
+
+msgctxt "#30313"
+msgid "Menu"
+msgstr "القائمة"
+
+msgctxt "#30314"
+msgid "Play"
+msgstr "تشغيل"
+
+msgctxt "#30315"
+msgid "Suppress notifications for connection errors"
+msgstr "كتم الإشعارات لأخطاء الاتصال"
+
+msgctxt "#30316"
+msgid "Connection Error"
+msgstr "خطأ في الاتصال"
+
+msgctxt "#30317"
+msgid "Play All"
+msgstr "تشغيل الكل"
+
+msgctxt "#30318"
+msgid "Music - Albums"
+msgstr "موسيقى - ألبومات"
+
+msgctxt "#30320"
+msgid " - Albums"
+msgstr "- ألبومات"
+
+msgctxt "#30322"
+msgid "Auto resume"
+msgstr "استئناف تلقائي"
+
+msgctxt "#30323"
+msgid "Artists"
+msgstr "الفنانين"
+
+msgctxt "#30325"
+msgid " - Genres"
+msgstr "- أنواع"
+
+msgctxt "#30327"
+msgid "Go To Season"
+msgstr "الانتقال إلى الموسم"
+
+msgctxt "#30328"
+msgid "Show empty folders (shows, seasons, collections)"
+msgstr "إظهار المجلدات الفارغة (مسلسلات، مواسم، مجموعات)"
+
+msgctxt "#30329"
+msgid "Screensaver"
+msgstr "شاشة التوقف"
+
+msgctxt "#30330"
+msgid "Show change user dialog"
+msgstr "أظهر نافذة تبديل المستخدم"
+
+msgctxt "#30331"
+msgid "Movies per page"
+msgstr "الأفلام في كل صفحة"
+
+msgctxt "#30332"
+msgid "Stop media playback on screensaver activation"
+msgstr "أوقف تشغيل الوسائط عند تفعيل شاشة التوقف"
+
+msgctxt "#30333"
+msgid "Cache artwork in the background"
+msgstr "خزّن الصور الفنية في الخلفية"
+
+msgctxt "#30334"
+msgid "Use JellyCon context menu"
+msgstr "استعمل قائمة سياق JellyCon"
+
+msgctxt "#30337"
+msgid "Song"
+msgstr "أغنية"
+
+msgctxt "#30338"
+msgid "Album"
+msgstr "ألبوم"
+
+msgctxt "#30339"
+msgid "Person"
+msgstr "شخص"
+
+msgctxt "#30340"
+msgid "Group movies into collections"
+msgstr "جمّع الأفلام في مجموعات"
+
+msgctxt "#30341"
+msgid "Background image update interval (0 = disabled)"
+msgstr "مدة تحديث صورة الخلفية بالدقائق (0 = معطّل)"
+
+msgctxt "#30342"
+msgid "New content check interval (0 = disabled)"
+msgstr "مدة فحص المحتوى الجديد بالدقائق (0 = معطّل)"
+
+msgctxt "#30343"
+msgid "Changes Require Kodi Restart"
+msgstr "التغييرات تحتاج إعادة تشغيل Kodi"
+
+msgctxt "#30344"
+msgid "Number of images removed from cache"
+msgstr "عدد الصور المحذوفة من الذاكرة المؤقتة"
+
+msgctxt "#30345"
+msgid "Cache Jellyfin server data requests"
+msgstr "خزّن طلبات بيانات خادم Jellyfin مؤقتاً"
+
+msgctxt "#30346"
+msgid "Deleteing Cached Images"
+msgstr "جاري حذف الصور المخزنة مؤقتاً"
+
+msgctxt "#30347"
+msgid "Getting Existing Images"
+msgstr "جاري جلب الصور الموجودة"
+
+msgctxt "#30348"
+msgid "Add user ratings"
+msgstr "أضف تقييمات المستخدمين"
+
+msgctxt "#30349"
+msgid " - Recently Played"
+msgstr "- شُغّلت مؤخراً"
+
+msgctxt "#30350"
+msgid "Music - Recently Added"
+msgstr "الموسيقى - أُضيفت مؤخراً"
+
+msgctxt "#30351"
+msgid "Music - Recently Played"
+msgstr "الموسيقى - شُغّلت مؤخراً"
+
+msgctxt "#30352"
+msgid "Music - Frequently Played"
+msgstr "الموسيقى - تُشغّل كثيراً"
+
+msgctxt "#30319"
+msgid "Music - All Album Artists"
+msgstr "الموسيقى - كل فناني الألبومات"
+
+msgctxt "#30321"
+msgid " - Album Artists"
+msgstr "- فناني الألبومات"
+
+msgctxt "#30353"
+msgid " - Frequently Played"
+msgstr "- تُشغّل كثيراً"
+
+msgctxt "#30354"
+msgid "Go To Series"
+msgstr "روح للمسلسل"
+
+msgctxt "#30355"
+msgid "Kodi Settings->Services->Allow remote control via HTTP"
+msgstr "إعدادات Kodi->الخدمات->السماح بالتحكم عن بعد عبر HTTP"
+
+msgctxt "#30356"
+msgid "Loading existing image list"
+msgstr "جاري تحميل قائمة الصور الموجودة"
+
+msgctxt "#30357"
+msgid "Processing existing image list"
+msgstr "جاري معالجة قائمة الصور الموجودة"
+
+msgctxt "#30358"
+msgid "Retreiving remote image list"
+msgstr "جاري جلب قائمة الصور البعيدة"
+
+msgctxt "#30359"
+msgid "Building full image list"
+msgstr "جاري بناء قائمة الصور الكاملة"
+
+msgctxt "#30360"
+msgid " - Channels"
+msgstr "- القنوات"
+
+msgctxt "#30361"
+msgid " - Programs"
+msgstr "- البرامج"
+
+msgctxt "#30362"
+msgid " - Recordings"
+msgstr "- التسجيلات"
+
+msgctxt "#30363"
+msgid "Save Password?"
+msgstr "تحفظ كلمة السر؟"
+
+msgctxt "#30364"
+msgid "Do you want to save the password?"
+msgstr "تحب تحفظ كلمة السر؟"
+
+msgctxt "#30365"
+msgid "Manual Login"
+msgstr "دخول يدوي"
+
+msgctxt "#30366"
+msgid "Manually enter user details"
+msgstr "أدخل بيانات المستخدم يدوياً"
+
+msgctxt "#30367"
+msgid "Allow fast user switching password saving"
+msgstr "اسمح بحفظ كلمة السر لتبديل المستخدم السريع"
+
+msgctxt "#30368"
+msgid "Clear Password?"
+msgstr "تمسح كلمة السر؟"
+
+msgctxt "#30369"
+msgid "Do you want to clear your saved password?"
+msgstr "تحب تمسح كلمة السر المحفوظة؟"
+
+msgctxt "#30370"
+msgid "Do you want to manually enter a server url?"
+msgstr "تحب تدخل رابط الخادم يدوياً؟"
+
+msgctxt "#30371"
+msgid "Could not connect to the URL you entered, do you want to try again?"
+msgstr "ما قدرناش نتصلو بالرابط اللي دخلتو، تحب تعاود؟"
+
+msgctxt "#30372"
+msgid "Server URL"
+msgstr "رابط الخادم"
+
+msgctxt "#30373"
+msgid "Scanning for local servers"
+msgstr "جاري البحث عن خوادم محلية"
+
+msgctxt "#30374"
+msgid "Sending request"
+msgstr "جاري إرسال الطلب"
+
+msgctxt "#30375"
+msgid "Receiving data packet"
+msgstr "جاري استقبال حزمة البيانات"
+
+msgctxt "#30376"
+msgid "Checking server url"
+msgstr "جاري التحقق من رابط الخادم"
+
+msgctxt "#30377"
+msgid "Sending request"
+msgstr "جاري إرسال الطلب"
+
+msgctxt "#30378"
+msgid "Persist user details"
+msgstr "احفظ بيانات المستخدم"
+
+msgctxt "#30379"
+msgid "External subtitle prompt"
+msgstr "تنبيه الترجمة الخارجية"
+
+msgctxt "#30380"
+msgid "Never"
+msgstr "أبداً"
+
+msgctxt "#30381"
+msgid "More than one"
+msgstr "أكثر من واحدة"
+
+msgctxt "#30382"
+msgid "Always"
+msgstr "دائماً"
+
+msgctxt "#30383"
+msgid "System - "
+msgstr "النظام -"
+
+msgctxt "#30384"
+msgid "Random movies interval minutes (0 = disabled)"
+msgstr "مدة الأفلام العشوائية بالدقائق (0 = معطّل)"
+
+msgctxt "#30385"
+msgid "Existing images before delete : "
+msgstr "الصور الموجودة قبل الحذف :"
+
+msgctxt "#30386"
+msgid "Unused Jellyfin images : "
+msgstr "صور Jellyfin غير المستعملة :"
+
+msgctxt "#30387"
+msgid "Unused images removed : "
+msgstr "الصور غير المستعملة المحذوفة :"
+
+msgctxt "#30388"
+msgid "Server details"
+msgstr "تفاصيل الخادم"
+
+msgctxt "#30389"
+msgid "User details"
+msgstr "تفاصيل المستخدم"
+
+msgctxt "#30390"
+msgid "Protocol"
+msgstr "البروتوكول"
+
+msgctxt "#30391"
+msgid "HTTP"
+msgstr "HTTP"
+
+msgctxt "#30392"
+msgid "HTTPS"
+msgstr "HTTPS"
+
+msgctxt "#30393"
+msgid "Clear Cache Result"
+msgstr "نتيجة مسح الذاكرة المؤقتة"
+
+msgctxt "#30394"
+msgid "Cache files deleted"
+msgstr "تم حذف ملفات الذاكرة المؤقتة"
+
+msgctxt "#30395"
+msgid "Clear cached server data"
+msgstr "امسح بيانات الخادم المخزنة مؤقتاً"
+
+msgctxt "#30397"
+msgid " - Pages"
+msgstr "- الصفحات"
+
+msgctxt "#30398"
+msgid "Refresh Jellyfin Metadata"
+msgstr "حدّث بيانات Jellyfin الوصفية"
+
+msgctxt "#30399"
+msgid "Hide"
+msgstr "أخفِ"
+
+msgctxt "#30400"
+msgid "Cache images interval minutes (0 = disabled)"
+msgstr "مدة تخزين الصور مؤقتاً بالدقائق (0 = معطّل)"
+
+msgctxt "#30401"
+msgid "Info"
+msgstr "معلومات"
+
+msgctxt "#30402"
+msgid "Add to Kodi Playlist"
+msgstr "أضف لقائمة تشغيل Kodi"
+
+msgctxt "#30403"
+msgid "Movies - Recommendations"
+msgstr "الأفلام - التوصيات"
+
+msgctxt "#30404"
+msgid " - A-Z"
+msgstr "- أ-ي"
+
+msgctxt "#30405"
+msgid " - Show All"
+msgstr "- أظهر الكل"
+
+msgctxt "#30406"
+msgid "Jellyfin Libraries"
+msgstr "مكتبات Jellyfin"
+
+msgctxt "#30407"
+msgid "Global Lists"
+msgstr "القوائم العامة"
+
+msgctxt "#30408"
+msgid "Custom Widgets"
+msgstr "ودجات مخصصة"
+
+msgctxt "#30409"
+msgid "Add-on Actions"
+msgstr "إجراءات الإضافة"
+
+msgctxt "#30410"
+msgid " - Collections"
+msgstr "- المجموعات"
+
+msgctxt "#30411"
+msgid " - Years"
+msgstr "- السنوات"
+
+msgctxt "#30412"
+msgid " - Decades"
+msgstr "- العقود"
+
+msgctxt "#30413"
+msgid " - Tags"
+msgstr "- الوسوم"
+
+msgctxt "#30414"
+msgid " - Favorites"
+msgstr "- المفضلة"
+
+msgctxt "#30415"
+msgid " - Favorite Collections"
+msgstr "- المجموعات المفضلة"
+
+msgctxt "#30416"
+msgid "HTTP timeout seconds"
+msgstr "مهلة HTTP بالثواني"
+
+msgctxt "#30417"
+msgid "You do not have permision to delete this item"
+msgstr "ما عندكش الصلاحية باش تحذف هاد العنصر"
+
+msgctxt "#30418"
+msgid "Audio bitrate (Kbits)"
+msgstr "معدل بتات الصوت (Kbits)"
+
+msgctxt "#30419"
+msgid "Audio codec"
+msgstr "ترميز الصوت"
+
+msgctxt "#30420"
+msgid "Audio max channels"
+msgstr "أقصى عدد قنوات للصوت"
+
+msgctxt "#30421"
+msgid "Views"
+msgstr "المشاهدات"
+
+msgctxt "#30422"
+msgid "Sorting"
+msgstr "الترتيب"
+
+msgctxt "#30423"
+msgid "NotSet"
+msgstr "غير محدد"
+
+msgctxt "#30424"
+msgid "Default"
+msgstr "افتراضي"
+
+msgctxt "#30425"
+msgid "Year"
+msgstr "السنة"
+
+msgctxt "#30426"
+msgid "Title"
+msgstr "العنوان"
+
+msgctxt "#30427"
+msgid "Added"
+msgstr "أُضيف"
+
+msgctxt "#30428"
+msgid "Rating"
+msgstr "التقييم"
+
+msgctxt "#30429"
+msgid "Genre"
+msgstr "النوع"
+
+msgctxt "#30430"
+msgid "Label"
+msgstr "التسمية"
+
+msgctxt "#30431"
+msgid "Seasons"
+msgstr "المواسم"
+
+msgctxt "#30432"
+msgid "Hide watched items in lists"
+msgstr "خبي العناصر اللي شفتها في القوائم"
+
+msgctxt "#30433"
+msgid "Allow direct file playback"
+msgstr "اسمح بالتشغيل المباشر للملف"
+
+msgctxt "#30434"
+msgid "Force transcode stream bitrate (Kbits)"
+msgstr "فرض معدل بتات تدفق التحويل (Kbits)"
+
+msgctxt "#30435"
+msgid "Connection speed test"
+msgstr "اختبار سرعة الاتصال"
+
+msgctxt "#30436"
+msgid "Speed test data size (MB)"
+msgstr "حجم بيانات اختبار السرعة (MB)"
+
+msgctxt "#30437"
+msgid "Playback options"
+msgstr "خيارات التشغيل"
+
+msgctxt "#30438"
+msgid "Play cinema intros"
+msgstr "شغّل مقدمات السينما"
+
+msgctxt "#30439"
+msgid "Show play next episode at time left in seconds"
+msgstr "ورّي شغّل الحلقة الجاية عند الوقت المتبقي بالثواني"
+
+msgctxt "#30440"
+msgid "Play next"
+msgstr "شغّل اللي بعدو"
+
+msgctxt "#30441"
+msgid "Use cached widget data"
+msgstr "استعمل بيانات الويدجت المخزنة"
+
+msgctxt "#30442"
+msgid "Simple new content check"
+msgstr "فحص بسيط للمحتوى الجديد"
+
+msgctxt "#30443"
+msgid "Quick Connect"
+msgstr "Quick Connect"
+
+msgctxt "#30444"
+msgid "Login using Quick Connect"
+msgstr "دخول باستعمال Quick Connect"
+
+msgctxt "#30445"
+msgid "Continue Watching"
+msgstr "كمّل المشاهدة"
+
+msgctxt "#30446"
+msgid "There was an error logging in"
+msgstr "وقع خطأ في تسجيل الدخول"
+
+msgctxt "#30447"
+msgid "Max Play Queue Size"
+msgstr "أقصى حجم لقائمة التشغيل"
+
+msgctxt "#30448"
+msgid "Shuffle"
+msgstr "خلط عشوائي"
+
+msgctxt "#30449"
+msgid "Instant Mix"
+msgstr "مزيج فوري"
+
+msgctxt "#30450"
+msgid "Next Up Rewatching"
+msgstr "إعادة مشاهدة اللي جاي"
+
+msgctxt "#30451"
+msgid "Rewatch Days (0 = Disabled)"
+msgstr "أيام إعادة المشاهدة (0 = معطّل)"
+
+msgctxt "#30452"
+msgid "Combine instead of replace (might cause slow-down)"
+msgstr "دمج بدل الاستبدال (يقدر يبطّأ)"
+
+msgctxt "#30453"
+msgid "Hide number of items to show on entry title"
+msgstr "خبي عدد العناصر اللي تتعرض في عنوان الدخول"
+
+msgctxt "#30454"
+msgid " - Totally Unwatched"
+msgstr " - ما شفتهمش نهائياً"
+
+msgctxt "#30455"
+msgid "TV Shows - Random"
+msgstr "مسلسلات - عشوائي"
+
+msgctxt "#30456"
+msgid "All - Random"
+msgstr "الكل - عشوائي"
+
+msgctxt "#30457"
+msgid "All - Recently Added"
+msgstr "الكل - أُضيف حديثاً"
+
+msgctxt "#30458"
+msgid "All - Favorites"
+msgstr "الكل - المفضلة"
+
+msgctxt "#30666"
+msgid "Segment Skipper"
+msgstr "متخطي المقاطع"
+
+msgctxt "#30667"
+msgid "Action to take"
+msgstr "الإجراء اللي يتخذ"
+
+msgctxt "#30668"
+msgid "Start Offset (seconds)"
+msgstr "إزاحة البداية (ثواني)"
+
+msgctxt "#30669"
+msgid "End Offset (seconds)"
+msgstr "إزاحة النهاية (ثواني)"
+
+msgctxt "#30670"
+msgid "Intro Skipper"
+msgstr "متخطي المقدمة"
+
+msgctxt "#30671"
+msgid "Credit Skipper"
+msgstr "متخطي الشارات"
+
+msgctxt "#30672"
+msgid "Skip"
+msgstr "تخطى"
+
+msgctxt "#30673"
+msgid "Ask"
+msgstr "اسأل"
+
+msgctxt "#30674"
+msgid "Do Nothing"
+msgstr "ما دير والو"
+
+msgctxt "#30675"
+msgid "Commercial Skipper"
+msgstr "متخطي الإعلانات"
+
+msgctxt "#30676"
+msgid "Preview Skipper"
+msgstr "متخطي المعاينة"
+
+msgctxt "#30677"
+msgid "Recap Skipper"
+msgstr "متخطي الملخص"
+
+msgctxt "#30678"
+msgid "TV Shows per page"
+msgstr "مسلسلات في كل صفحة"
+
+msgctxt "#30679"
+msgid "Quick Connect: Enter code {} on another device to authorize"
+msgstr "Quick Connect: أدخل الرمز {} في جهاز آخر باش تصرّح"
+
+msgctxt "#30680"
+msgid "Waiting for authorization... ({}/{})"
+msgstr "راه يستنى التصريح... ({}/{})"
+
+msgctxt "#30681"
+msgid "Quick Connect authentication failed. Please try again."
+msgstr "فشل التحقق من Quick Connect. عاود جرّب."
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "انتهت مهلة Quick Connect. عاود جرّب."
