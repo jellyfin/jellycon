@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-25 16:44+0000\n"
-"Last-Translator: INOUE Daisuke <inoue.daisuke@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 04:50+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Japanese <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/ja/>\n"
 "Language: ja_jp\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30112"
 msgid "Loading Content"
@@ -788,3 +788,451 @@ msgstr "メディアストリーム情報を含める"
 msgctxt "#30183"
 msgid "Include people"
 msgstr "人物を含める"
+
+msgctxt "#30206"
+msgid "Playback type"
+msgstr "再生タイプ"
+
+msgctxt "#30207"
+msgid "Playback"
+msgstr "再生"
+
+msgctxt "#30208"
+msgid "Max stream bitrate (Kbits)"
+msgstr "最大ストリームビットレート (Kbits)"
+
+msgctxt "#30209"
+msgid "File direct path"
+msgstr "ファイル直接パス"
+
+msgctxt "#30210"
+msgid "HTTP direct stream"
+msgstr "HTTP ダイレクトストリーム"
+
+msgctxt "#30211"
+msgid "Transcode options"
+msgstr "トランスコードオプション"
+
+msgctxt "#30212"
+msgid "Video max width"
+msgstr "動画最大幅"
+
+msgctxt "#30213"
+msgid "Video force 8 bit"
+msgstr "動画を8ビットに強制"
+
+msgctxt "#30214"
+msgid "Events"
+msgstr "イベント"
+
+msgctxt "#30215"
+msgid "On playback stop (100% = disabled)"
+msgstr "再生停止時 (100% = 無効)"
+
+msgctxt "#30216"
+msgid "Item Details"
+msgstr "アイテム詳細"
+
+msgctxt "#30217"
+msgid "Prompt to delete episode after %"
+msgstr "% 後にエピソード削除を確認"
+
+msgctxt "#30218"
+msgid "Play next episode after %"
+msgstr "% 後に次のエピソードを再生"
+
+msgctxt "#30219"
+msgid " - Prompt before play"
+msgstr "- 再生前に確認"
+
+msgctxt "#30220"
+msgid "Prompt to delete movie after %"
+msgstr "% 後に映画削除を確認"
+
+msgctxt "#30355"
+msgid "Kodi Settings->Services->Allow remote control via HTTP"
+msgstr "Kodi 設定->サービス->HTTP 経由のリモートコントロールを許可"
+
+msgctxt "#30379"
+msgid "External subtitle prompt"
+msgstr "外部字幕の確認"
+
+msgctxt "#30380"
+msgid "Never"
+msgstr "なし"
+
+msgctxt "#30381"
+msgid "More than one"
+msgstr "複数"
+
+msgctxt "#30382"
+msgid "Always"
+msgstr "常に"
+
+msgctxt "#30383"
+msgid "System - "
+msgstr "システム -"
+
+msgctxt "#30384"
+msgid "Random movies interval minutes (0 = disabled)"
+msgstr "ランダム映画の間隔 (分) (0 = 無効)"
+
+msgctxt "#30385"
+msgid "Existing images before delete : "
+msgstr "削除前の既存画像 :"
+
+msgctxt "#30386"
+msgid "Unused Jellyfin images : "
+msgstr "未使用の Jellyfin 画像 :"
+
+msgctxt "#30387"
+msgid "Unused images removed : "
+msgstr "削除された未使用画像 :"
+
+msgctxt "#30388"
+msgid "Server details"
+msgstr "サーバー詳細"
+
+msgctxt "#30389"
+msgid "User details"
+msgstr "ユーザー詳細"
+
+msgctxt "#30390"
+msgid "Protocol"
+msgstr "プロトコル"
+
+msgctxt "#30391"
+msgid "HTTP"
+msgstr "HTTP"
+
+msgctxt "#30392"
+msgid "HTTPS"
+msgstr "HTTPS"
+
+msgctxt "#30393"
+msgid "Clear Cache Result"
+msgstr "キャッシュクリア結果"
+
+msgctxt "#30394"
+msgid "Cache files deleted"
+msgstr "キャッシュファイルを削除しました"
+
+msgctxt "#30395"
+msgid "Clear cached server data"
+msgstr "キャッシュされたサーバーデータをクリア"
+
+msgctxt "#30397"
+msgid " - Pages"
+msgstr "- ページ"
+
+msgctxt "#30398"
+msgid "Refresh Jellyfin Metadata"
+msgstr "Jellyfin メタデータを更新"
+
+msgctxt "#30399"
+msgid "Hide"
+msgstr "非表示"
+
+msgctxt "#30400"
+msgid "Cache images interval minutes (0 = disabled)"
+msgstr "画像キャッシュの間隔 (分) (0 = 無効)"
+
+msgctxt "#30401"
+msgid "Info"
+msgstr "情報"
+
+msgctxt "#30402"
+msgid "Add to Kodi Playlist"
+msgstr "Kodi プレイリストに追加"
+
+msgctxt "#30403"
+msgid "Movies - Recommendations"
+msgstr "映画 - おすすめ"
+
+msgctxt "#30404"
+msgid " - A-Z"
+msgstr "- A-Z"
+
+msgctxt "#30405"
+msgid " - Show All"
+msgstr "- すべて表示"
+
+msgctxt "#30406"
+msgid "Jellyfin Libraries"
+msgstr "Jellyfin ライブラリ"
+
+msgctxt "#30407"
+msgid "Global Lists"
+msgstr "グローバルリスト"
+
+msgctxt "#30408"
+msgid "Custom Widgets"
+msgstr "カスタムウィジェット"
+
+msgctxt "#30409"
+msgid "Add-on Actions"
+msgstr "アドオンアクション"
+
+msgctxt "#30410"
+msgid " - Collections"
+msgstr "- コレクション"
+
+msgctxt "#30411"
+msgid " - Years"
+msgstr "- 年"
+
+msgctxt "#30412"
+msgid " - Decades"
+msgstr "- 年代"
+
+msgctxt "#30413"
+msgid " - Tags"
+msgstr "- タグ"
+
+msgctxt "#30414"
+msgid " - Favorites"
+msgstr "- お気に入り"
+
+msgctxt "#30415"
+msgid " - Favorite Collections"
+msgstr "- お気に入りコレクション"
+
+msgctxt "#30416"
+msgid "HTTP timeout seconds"
+msgstr "HTTP タイムアウト (秒)"
+
+msgctxt "#30417"
+msgid "You do not have permision to delete this item"
+msgstr "このアイテムを削除する権限がありません"
+
+msgctxt "#30418"
+msgid "Audio bitrate (Kbits)"
+msgstr "音声ビットレート (Kbits)"
+
+msgctxt "#30419"
+msgid "Audio codec"
+msgstr "音声コーデック"
+
+msgctxt "#30420"
+msgid "Audio max channels"
+msgstr "音声最大チャンネル数"
+
+msgctxt "#30421"
+msgid "Views"
+msgstr "ビュー"
+
+msgctxt "#30422"
+msgid "Sorting"
+msgstr "並び替え"
+
+msgctxt "#30423"
+msgid "NotSet"
+msgstr "未設定"
+
+msgctxt "#30424"
+msgid "Default"
+msgstr "デフォルト"
+
+msgctxt "#30425"
+msgid "Year"
+msgstr "年"
+
+msgctxt "#30426"
+msgid "Title"
+msgstr "タイトル"
+
+msgctxt "#30427"
+msgid "Added"
+msgstr "追加日"
+
+msgctxt "#30428"
+msgid "Rating"
+msgstr "評価"
+
+msgctxt "#30429"
+msgid "Genre"
+msgstr "ジャンル"
+
+msgctxt "#30430"
+msgid "Label"
+msgstr "ラベル"
+
+msgctxt "#30431"
+msgid "Seasons"
+msgstr "シーズン"
+
+msgctxt "#30432"
+msgid "Hide watched items in lists"
+msgstr "リストで視聴済みアイテムを非表示"
+
+msgctxt "#30433"
+msgid "Allow direct file playback"
+msgstr "ファイルの直接再生を許可"
+
+msgctxt "#30434"
+msgid "Force transcode stream bitrate (Kbits)"
+msgstr "ストリームビットレートを強制トランスコード (Kbits)"
+
+msgctxt "#30435"
+msgid "Connection speed test"
+msgstr "接続速度テスト"
+
+msgctxt "#30436"
+msgid "Speed test data size (MB)"
+msgstr "速度テストデータサイズ (MB)"
+
+msgctxt "#30437"
+msgid "Playback options"
+msgstr "再生オプション"
+
+msgctxt "#30438"
+msgid "Play cinema intros"
+msgstr "シネマイントロを再生"
+
+msgctxt "#30439"
+msgid "Show play next episode at time left in seconds"
+msgstr "残り時間 (秒) で次のエピソード再生を表示"
+
+msgctxt "#30440"
+msgid "Play next"
+msgstr "次を再生"
+
+msgctxt "#30441"
+msgid "Use cached widget data"
+msgstr "キャッシュされたウィジェットデータを使用"
+
+msgctxt "#30442"
+msgid "Simple new content check"
+msgstr "シンプルな新規コンテンツチェック"
+
+msgctxt "#30443"
+msgid "Quick Connect"
+msgstr "クイックコネクト"
+
+msgctxt "#30444"
+msgid "Login using Quick Connect"
+msgstr "クイックコネクトでログイン"
+
+msgctxt "#30445"
+msgid "Continue Watching"
+msgstr "視聴を続ける"
+
+msgctxt "#30446"
+msgid "There was an error logging in"
+msgstr "ログイン中にエラーが発生しました"
+
+msgctxt "#30447"
+msgid "Max Play Queue Size"
+msgstr "再生キューの最大サイズ"
+
+msgctxt "#30448"
+msgid "Shuffle"
+msgstr "シャッフル"
+
+msgctxt "#30449"
+msgid "Instant Mix"
+msgstr "インスタントミックス"
+
+msgctxt "#30450"
+msgid "Next Up Rewatching"
+msgstr "次に視聴する - 再視聴"
+
+msgctxt "#30451"
+msgid "Rewatch Days (0 = Disabled)"
+msgstr "再視聴日数 (0 = 無効)"
+
+msgctxt "#30452"
+msgid "Combine instead of replace (might cause slow-down)"
+msgstr "置き換えではなく結合 (遅くなる可能性があります)"
+
+msgctxt "#30453"
+msgid "Hide number of items to show on entry title"
+msgstr "エントリタイトルに表示するアイテム数を非表示"
+
+msgctxt "#30454"
+msgid " - Totally Unwatched"
+msgstr " - 完全に未視聴"
+
+msgctxt "#30455"
+msgid "TV Shows - Random"
+msgstr "TV番組 - ランダム"
+
+msgctxt "#30456"
+msgid "All - Random"
+msgstr "すべて - ランダム"
+
+msgctxt "#30457"
+msgid "All - Recently Added"
+msgstr "すべて - 最近追加"
+
+msgctxt "#30458"
+msgid "All - Favorites"
+msgstr "すべて - お気に入り"
+
+msgctxt "#30666"
+msgid "Segment Skipper"
+msgstr "セグメントスキッパー"
+
+msgctxt "#30667"
+msgid "Action to take"
+msgstr "実行するアクション"
+
+msgctxt "#30668"
+msgid "Start Offset (seconds)"
+msgstr "開始オフセット (秒)"
+
+msgctxt "#30669"
+msgid "End Offset (seconds)"
+msgstr "終了オフセット (秒)"
+
+msgctxt "#30670"
+msgid "Intro Skipper"
+msgstr "イントロスキッパー"
+
+msgctxt "#30671"
+msgid "Credit Skipper"
+msgstr "クレジットスキッパー"
+
+msgctxt "#30672"
+msgid "Skip"
+msgstr "スキップ"
+
+msgctxt "#30673"
+msgid "Ask"
+msgstr "確認"
+
+msgctxt "#30674"
+msgid "Do Nothing"
+msgstr "何もしない"
+
+msgctxt "#30675"
+msgid "Commercial Skipper"
+msgstr "コマーシャルスキッパー"
+
+msgctxt "#30676"
+msgid "Preview Skipper"
+msgstr "プレビュースキッパー"
+
+msgctxt "#30677"
+msgid "Recap Skipper"
+msgstr "前回のあらすじスキッパー"
+
+msgctxt "#30678"
+msgid "TV Shows per page"
+msgstr "1ページあたりのTV番組数"
+
+msgctxt "#30679"
+msgid "Quick Connect: Enter code {} on another device to authorize"
+msgstr "クイックコネクト: 別のデバイスでコード {} を入力して認証してください"
+
+msgctxt "#30680"
+msgid "Waiting for authorization... ({}/{})"
+msgstr "認証を待機中... ({}/{})"
+
+msgctxt "#30681"
+msgid "Quick Connect authentication failed. Please try again."
+msgstr "クイックコネクト認証に失敗しました。もう一度お試しください。"
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "クイックコネクトがタイムアウトしました。もう一度お試しください。"
