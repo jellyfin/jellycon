@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-08-28 08:02+0000\n"
-"Last-Translator: Pavel Miniutka <pavel.miniutka@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 04:50+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Belarusian <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/be/>\n"
 "Language: be_by\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30001"
 msgid "Port"
@@ -151,3 +151,1090 @@ msgstr "Прайграванне"
 msgctxt "#30226"
 msgid "Default"
 msgstr "Прадвызначана"
+
+msgctxt "#30010"
+msgid "Number of performance profiles to capture"
+msgstr "Колькасць профіляў прадукцыйнасці для запісу"
+
+msgctxt "#30015"
+msgid "Log timing data"
+msgstr "Запісваць даныя часу"
+
+msgctxt "#30019"
+msgid "Filtered episode name format"
+msgstr "Фармат назвы адфільтраванага эпізода"
+
+msgctxt "#30020"
+msgid "Flatten single season"
+msgstr "Аб'яднаць адзін сезон"
+
+msgctxt "#30021"
+msgid "Show all episodes item"
+msgstr "Паказваць элемент «Усе эпізоды»"
+
+msgctxt "#30023"
+msgid "Hide unwatched episode details"
+msgstr "Хаваць падрабязнасці непрагледжаных эпізодаў"
+
+msgctxt "#30026"
+msgid "Widget item select action"
+msgstr "Дзеянне выбару элемента віджэта"
+
+msgctxt "#30027"
+msgid "Enable debug logging"
+msgstr "Уключыць журнал адладкі"
+
+msgctxt "#30044"
+msgid "Incorrect Username/Password"
+msgstr "Няправільнае імя карыстальніка або пароль"
+
+msgctxt "#30045"
+msgid "Username not found"
+msgstr "Імя карыстальніка не знойдзена"
+
+msgctxt "#30053"
+msgid "Waiting for server to delete"
+msgstr "Чаканне выдалення серверам"
+
+msgctxt "#30063"
+msgid "N/A"
+msgstr "Н/Д"
+
+msgctxt "#30111"
+msgid "Services"
+msgstr "Службы"
+
+msgctxt "#30113"
+msgid "Retrieving Data"
+msgstr "Атрыманне даных"
+
+msgctxt "#30114"
+msgid "Jump back seconds"
+msgstr "Пераскочыць назад на секунды"
+
+msgctxt "#30116"
+msgid "Add unwatched counts to names"
+msgstr "Дадаваць колькасць непрагледжаных да назваў"
+
+msgctxt "#30118"
+msgid "Add resume percent to names"
+msgstr "Дадаваць працэнт працягу да назваў"
+
+msgctxt "#30120"
+msgid "Show load progress"
+msgstr "Паказваць прагрэс загрузкі"
+
+msgctxt "#30121"
+msgid "On resume"
+msgstr "Пры працягу"
+
+msgctxt "#30126"
+msgid "Processing Item : "
+msgstr "Апрацоўка элемента:"
+
+msgctxt "#30163"
+msgid "Add (cc) if subtitle is available"
+msgstr "Дадаць (cc), калі субтытры даступныя"
+
+msgctxt "#30166"
+msgid "Select Server"
+msgstr "Выбраць сервер"
+
+msgctxt "#30181"
+msgid "Include plot"
+msgstr "Уключыць сюжэт"
+
+msgctxt "#30182"
+msgid "Include media stream info"
+msgstr "Уключыць звесткі пра медыяпаток"
+
+msgctxt "#30183"
+msgid "Include people"
+msgstr "Уключыць людзей"
+
+msgctxt "#30208"
+msgid "Max stream bitrate (Kbits)"
+msgstr "Макс. бітрэйт патоку (Кбіт/с)"
+
+msgctxt "#30209"
+msgid "File direct path"
+msgstr "Прамы шлях да файла"
+
+msgctxt "#30210"
+msgid "HTTP direct stream"
+msgstr "Прамы паток HTTP"
+
+msgctxt "#30211"
+msgid "Transcode options"
+msgstr "Параметры транскадавання"
+
+msgctxt "#30212"
+msgid "Video max width"
+msgstr "Макс. шырыня відэа"
+
+msgctxt "#30213"
+msgid "Video force 8 bit"
+msgstr "Прымусовае 8-бітнае відэа"
+
+msgctxt "#30214"
+msgid "Events"
+msgstr "Падзеі"
+
+msgctxt "#30215"
+msgid "On playback stop (100% = disabled)"
+msgstr "Пры спыненні прайгравання (100% = адключана)"
+
+msgctxt "#30216"
+msgid "Item Details"
+msgstr "Падрабязнасці элемента"
+
+msgctxt "#30217"
+msgid "Prompt to delete episode after %"
+msgstr "Запыт на выдаленне эпізода пасля %"
+
+msgctxt "#30218"
+msgid "Play next episode after %"
+msgstr "Прайграць наступны эпізод пасля %"
+
+msgctxt "#30219"
+msgid " - Prompt before play"
+msgstr "- Запыт перад прайграваннем"
+
+msgctxt "#30220"
+msgid "Prompt to delete movie after %"
+msgstr "Запыт на выдаленне фільма пасля %"
+
+msgctxt "#30222"
+msgid "Item Layout"
+msgstr "Размяшчэнне элементаў"
+
+msgctxt "#30223"
+msgid "Page Size and Filtering"
+msgstr "Памер старонкі і фільтраванне"
+
+msgctxt "#30224"
+msgid "Interaction"
+msgstr "Узаемадзеянне"
+
+msgctxt "#30225"
+msgid "Interface Mode"
+msgstr "Рэжым інтэрфейсу"
+
+msgctxt "#30227"
+msgid "Simple"
+msgstr "Просты"
+
+msgctxt "#30229"
+msgid "TV Shows"
+msgstr "Тэлесерыялы"
+
+msgctxt "#30231"
+msgid "Movies"
+msgstr "Фільмы"
+
+msgctxt "#30235"
+msgid "Episodes"
+msgstr "Эпізоды"
+
+msgctxt "#30236"
+msgid "Force transcode h265 (hevc)"
+msgstr "Прымусовае транскадаванне h265 (hevc)"
+
+msgctxt "#30237"
+msgid "Start from beginning"
+msgstr "Пачаць з пачатку"
+
+msgctxt "#30238"
+msgid "Playback stream options"
+msgstr "Параметры патоку прайгравання"
+
+msgctxt "#30239"
+msgid "Force transcode mpeg2"
+msgstr "Прымусовае транскадаванне mpeg2"
+
+msgctxt "#30240"
+msgid "Force transcode msmpeg4v3 (divx)"
+msgstr "Прымусовае транскадаванне msmpeg4v3 (divx)"
+
+msgctxt "#30241"
+msgid "Force transcode mpeg4"
+msgstr "Прымусовае транскадаванне mpeg4"
+
+msgctxt "#30242"
+msgid "Force transcode av1"
+msgstr "Прымусовае транскадаванне av1"
+
+msgctxt "#30246"
+msgid "Search"
+msgstr "Пошук"
+
+msgctxt "#30247"
+msgid "Custom Widget Content"
+msgstr "Уласны змест віджэта"
+
+msgctxt "#30250"
+msgid "Unknown"
+msgstr "Невядома"
+
+msgctxt "#30251"
+msgid "Movies - Genres"
+msgstr "Фільмы - Жанры"
+
+msgctxt "#30252"
+msgid "Movies - A-Z"
+msgstr "Фільмы - А-Я"
+
+msgctxt "#30254"
+msgid "Show add-on settings"
+msgstr "Паказаць налады дапаўнення"
+
+msgctxt "#30255"
+msgid "TV Shows - A-Z"
+msgstr "Тэлесерыялы - А-Я"
+
+msgctxt "#30256"
+msgid "Movies"
+msgstr "Фільмы"
+
+msgctxt "#30257"
+msgid "Movies - Recently Added"
+msgstr "Фільмы - Нядаўна дададзеныя"
+
+msgctxt "#30258"
+msgid "Movies - In Progress"
+msgstr "Фільмы - У працэсе"
+
+msgctxt "#30259"
+msgid "Movies - Favorites"
+msgstr "Фільмы - Абраныя"
+
+msgctxt "#30260"
+msgid "BoxSets"
+msgstr "Камплекты"
+
+msgctxt "#30261"
+msgid "TV Shows"
+msgstr "Тэлесерыялы"
+
+msgctxt "#30262"
+msgid "TV Shows - Favorites"
+msgstr "Тэлесерыялы - Абраныя"
+
+msgctxt "#30263"
+msgid "Episodes - Recently Added"
+msgstr "Эпізоды - Нядаўна дададзеныя"
+
+msgctxt "#30264"
+msgid "Episodes - In Progress"
+msgstr "Эпізоды - У працэсе"
+
+msgctxt "#30265"
+msgid "Episodes - Next Up"
+msgstr "Эпізоды - Далейшыя"
+
+msgctxt "#30266"
+msgid "Movies - Pages"
+msgstr "Фільмы - Старонкі"
+
+msgctxt "#30267"
+msgid " - In Progress"
+msgstr "- У працэсе"
+
+msgctxt "#30268"
+msgid " - Recently Added"
+msgstr "- Нядаўна дададзеныя"
+
+msgctxt "#30269"
+msgid "Movies - Random"
+msgstr "Фільмы - Выпадковыя"
+
+msgctxt "#30270"
+msgid "Mark Watched"
+msgstr "Пазначыць як прагледжанае"
+
+msgctxt "#30271"
+msgid "Mark Unwatched"
+msgstr "Пазначыць як непрагледжанае"
+
+msgctxt "#30272"
+msgid "Set Favourite"
+msgstr "Дадаць у абранае"
+
+msgctxt "#30273"
+msgid "Unset Favourite"
+msgstr "Выдаліць з абранага"
+
+msgctxt "#30274"
+msgid "Delete"
+msgstr "Выдаліць"
+
+msgctxt "#30275"
+msgid "Force Transcode"
+msgstr "Прымусовае транскадаванне"
+
+msgctxt "#30276"
+msgid "Extra Resume Prompt Detected"
+msgstr "Выяўлены дадатковы запыт працягу"
+
+msgctxt "#30277"
+msgid "JellyCon needs to prompt for resume on partily played items, Kodi can also prompt, this can cause a double prompt. Do you want to remove the double prompt?"
+msgstr ""
+"JellyCon павінен запытваць працяг для часткова прагледжаных элементаў, Kodi "
+"таксама можа запытваць, гэта можа выклікаць падвойны запыт. Вы хочаце "
+"прыбраць падвойны запыт?"
+
+msgctxt "#30278"
+msgid " - Next Up"
+msgstr "- Далейшае"
+
+msgctxt "#30279"
+msgid "TV Shows - Unwatched"
+msgstr "Тэлесерыялы - Непрагледжаныя"
+
+msgctxt "#30280"
+msgid "Missing Title"
+msgstr "Адсутнічае назва"
+
+msgctxt "#30281"
+msgid "Refresh Cached Images"
+msgstr "Абнавіць кэшаваныя выявы"
+
+msgctxt "#30282"
+msgid "No Jellyfin servers detected on your local network."
+msgstr "У вашай лакальнай сетцы не выяўлена сервераў Jellyfin."
+
+msgctxt "#30283"
+msgid "Play Next Episode?"
+msgstr "Прайграць наступны эпізод?"
+
+msgctxt "#30285"
+msgid " - Unwatched"
+msgstr "- Непрагледжаныя"
+
+msgctxt "#30286"
+msgid "Movies - Unwatched"
+msgstr "Фільмы - Непрагледжаныя"
+
+msgctxt "#30287"
+msgid "TV Shows - Latest"
+msgstr "Тэлесерыялы - Апошнія"
+
+msgctxt "#30288"
+msgid " - Latest"
+msgstr "- Апошнія"
+
+msgctxt "#30289"
+msgid "TV Shows - Genres"
+msgstr "Тэлесерыялы - Жанры"
+
+msgctxt "#30290"
+msgid "All"
+msgstr "Усе"
+
+msgctxt "#30291"
+msgid "Select Audio Stream"
+msgstr "Выбраць аўдыяпаток"
+
+msgctxt "#30292"
+msgid "Select Subtitle Stream"
+msgstr "Выбраць паток субтытраў"
+
+msgctxt "#30293"
+msgid "Cache images"
+msgstr "Кэшаваць выявы"
+
+msgctxt "#30294"
+msgid "Notice"
+msgstr "Заўвага"
+
+msgctxt "#30295"
+msgid "To use this feature you need HTTP control enabled"
+msgstr "Каб выкарыстоўваць гэтую функцыю, трэба ўключыць HTTP-кіраванне"
+
+msgctxt "#30296"
+msgid "Delete"
+msgstr "Выдаліць"
+
+msgctxt "#30297"
+msgid "Delete unused images?"
+msgstr "Выдаліць невыкарыстаныя выявы?"
+
+msgctxt "#30298"
+msgid "Deleting Kodi Images"
+msgstr "Выдаленне выяў Kodi"
+
+msgctxt "#30299"
+msgid "Cache Images"
+msgstr "Кэшаваць выявы"
+
+msgctxt "#30300"
+msgid "Cache all Jellyfin images as local Kodi images?"
+msgstr "Кэшаваць усе выявы Jellyfin як лакальныя выявы Kodi?"
+
+msgctxt "#30301"
+msgid "Caching Images"
+msgstr "Кэшаванне выяў"
+
+msgctxt "#30302"
+msgid "Existing images : "
+msgstr "Існуючыя выявы :"
+
+msgctxt "#30303"
+msgid "Missing Jellyfin images : "
+msgstr "Адсутныя выявы Jellyfin :"
+
+msgctxt "#30304"
+msgid "Cached Jellyfin images : "
+msgstr "Кэшаваныя выявы Jellyfin :"
+
+msgctxt "#30305"
+msgid "Not Found"
+msgstr "Не знойдзена"
+
+msgctxt "#30306"
+msgid "Playback starting"
+msgstr "Пачатак прайгравання"
+
+msgctxt "#30307"
+msgid "Play Trailer"
+msgstr "Прайграць трэйлер"
+
+msgctxt "#30308"
+msgid "Select Trailer"
+msgstr "Выбраць трэйлер"
+
+msgctxt "#30309"
+msgid "Select Media Source"
+msgstr "Выбраць крыніцу медыя"
+
+msgctxt "#30310"
+msgid "Enable Jellyfin remote control"
+msgstr "Уключыць дыстанцыйнае кіраванне Jellyfin"
+
+msgctxt "#30311"
+msgid "Library - "
+msgstr "Бібліятэка -"
+
+msgctxt "#30312"
+msgid "All - "
+msgstr "Усе -"
+
+msgctxt "#30313"
+msgid "Menu"
+msgstr "Меню"
+
+msgctxt "#30314"
+msgid "Play"
+msgstr "Прайграць"
+
+msgctxt "#30315"
+msgid "Suppress notifications for connection errors"
+msgstr "Падаўляць апавяшчэнні пра памылкі злучэння"
+
+msgctxt "#30316"
+msgid "Connection Error"
+msgstr "Памылка злучэння"
+
+msgctxt "#30317"
+msgid "Play All"
+msgstr "Прайграць усё"
+
+msgctxt "#30318"
+msgid "Music - Albums"
+msgstr "Музыка - Альбомы"
+
+msgctxt "#30320"
+msgid " - Albums"
+msgstr "- Альбомы"
+
+msgctxt "#30322"
+msgid "Auto resume"
+msgstr "Аўтапрацяг"
+
+msgctxt "#30323"
+msgid "Artists"
+msgstr "Выканаўцы"
+
+msgctxt "#30325"
+msgid " - Genres"
+msgstr "- Жанры"
+
+msgctxt "#30327"
+msgid "Go To Season"
+msgstr "Перайсці да сезона"
+
+msgctxt "#30328"
+msgid "Show empty folders (shows, seasons, collections)"
+msgstr "Паказваць пустыя папкі (серыялы, сезоны, калекцыі)"
+
+msgctxt "#30329"
+msgid "Screensaver"
+msgstr "Застаўка"
+
+msgctxt "#30330"
+msgid "Show change user dialog"
+msgstr "Паказваць дыялог змены карыстальніка"
+
+msgctxt "#30331"
+msgid "Movies per page"
+msgstr "Фільмаў на старонку"
+
+msgctxt "#30332"
+msgid "Stop media playback on screensaver activation"
+msgstr "Спыняць прайграванне медыя пры актывацыі застаўкі"
+
+msgctxt "#30333"
+msgid "Cache artwork in the background"
+msgstr "Кэшаваць графіку ў фоне"
+
+msgctxt "#30334"
+msgid "Use JellyCon context menu"
+msgstr "Выкарыстоўваць кантэкстнае меню JellyCon"
+
+msgctxt "#30337"
+msgid "Song"
+msgstr "Песня"
+
+msgctxt "#30338"
+msgid "Album"
+msgstr "Альбом"
+
+msgctxt "#30339"
+msgid "Person"
+msgstr "Асоба"
+
+msgctxt "#30340"
+msgid "Group movies into collections"
+msgstr "Групаваць фільмы ў калекцыі"
+
+msgctxt "#30341"
+msgid "Background image update interval (0 = disabled)"
+msgstr "Інтэрвал абнаўлення фонавай выявы (0 = адключана)"
+
+msgctxt "#30342"
+msgid "New content check interval (0 = disabled)"
+msgstr "Інтэрвал праверкі новага змесціва (0 = адключана)"
+
+msgctxt "#30343"
+msgid "Changes Require Kodi Restart"
+msgstr "Змены патрабуюць перазапуску Kodi"
+
+msgctxt "#30344"
+msgid "Number of images removed from cache"
+msgstr "Колькасць выяў, выдаленых з кэша"
+
+msgctxt "#30345"
+msgid "Cache Jellyfin server data requests"
+msgstr "Кэшаваць запыты даных сервера Jellyfin"
+
+msgctxt "#30346"
+msgid "Deleteing Cached Images"
+msgstr "Выдаленне кэшаваных выяў"
+
+msgctxt "#30347"
+msgid "Getting Existing Images"
+msgstr "Атрыманне існуючых выяў"
+
+msgctxt "#30348"
+msgid "Add user ratings"
+msgstr "Дадаць ацэнкі карыстальнікаў"
+
+msgctxt "#30349"
+msgid " - Recently Played"
+msgstr "- Нядаўна прайграныя"
+
+msgctxt "#30350"
+msgid "Music - Recently Added"
+msgstr "Музыка - Нядаўна дададзеныя"
+
+msgctxt "#30351"
+msgid "Music - Recently Played"
+msgstr "Музыка - Нядаўна прайграныя"
+
+msgctxt "#30352"
+msgid "Music - Frequently Played"
+msgstr "Музыка - Часта прайграныя"
+
+msgctxt "#30319"
+msgid "Music - All Album Artists"
+msgstr "Музыка - Усе выканаўцы альбомаў"
+
+msgctxt "#30321"
+msgid " - Album Artists"
+msgstr "- Выканаўцы альбомаў"
+
+msgctxt "#30353"
+msgid " - Frequently Played"
+msgstr "- Часта прайграныя"
+
+msgctxt "#30354"
+msgid "Go To Series"
+msgstr "Перайсці да серыяла"
+
+msgctxt "#30355"
+msgid "Kodi Settings->Services->Allow remote control via HTTP"
+msgstr "Налады Kodi->Службы->Дазволіць дыстанцыйнае кіраванне праз HTTP"
+
+msgctxt "#30356"
+msgid "Loading existing image list"
+msgstr "Загрузка спісу існуючых выяў"
+
+msgctxt "#30357"
+msgid "Processing existing image list"
+msgstr "Апрацоўка спісу існуючых выяў"
+
+msgctxt "#30358"
+msgid "Retreiving remote image list"
+msgstr "Атрыманне спісу дыстанцыйных выяў"
+
+msgctxt "#30359"
+msgid "Building full image list"
+msgstr "Фарміраванне поўнага спісу выяў"
+
+msgctxt "#30360"
+msgid " - Channels"
+msgstr "- Каналы"
+
+msgctxt "#30361"
+msgid " - Programs"
+msgstr "- Праграмы"
+
+msgctxt "#30362"
+msgid " - Recordings"
+msgstr "- Запісы"
+
+msgctxt "#30363"
+msgid "Save Password?"
+msgstr "Захаваць пароль?"
+
+msgctxt "#30364"
+msgid "Do you want to save the password?"
+msgstr "Вы хочаце захаваць пароль?"
+
+msgctxt "#30365"
+msgid "Manual Login"
+msgstr "Ручны ўваход"
+
+msgctxt "#30366"
+msgid "Manually enter user details"
+msgstr "Увесці даныя карыстальніка ўручную"
+
+msgctxt "#30367"
+msgid "Allow fast user switching password saving"
+msgstr "Дазволіць захаванне пароля пры хуткім пераключэнні карыстальнікаў"
+
+msgctxt "#30368"
+msgid "Clear Password?"
+msgstr "Ачысціць пароль?"
+
+msgctxt "#30369"
+msgid "Do you want to clear your saved password?"
+msgstr "Вы хочаце ачысціць захаваны пароль?"
+
+msgctxt "#30370"
+msgid "Do you want to manually enter a server url?"
+msgstr "Вы хочаце ўвесці URL сервера ўручную?"
+
+msgctxt "#30371"
+msgid "Could not connect to the URL you entered, do you want to try again?"
+msgstr "Не ўдалося падлучыцца да ўведзенага URL. Паспрабаваць яшчэ раз?"
+
+msgctxt "#30372"
+msgid "Server URL"
+msgstr "URL сервера"
+
+msgctxt "#30373"
+msgid "Scanning for local servers"
+msgstr "Пошук лакальных сервераў"
+
+msgctxt "#30374"
+msgid "Sending request"
+msgstr "Адпраўка запыту"
+
+msgctxt "#30375"
+msgid "Receiving data packet"
+msgstr "Атрыманне пакета даных"
+
+msgctxt "#30376"
+msgid "Checking server url"
+msgstr "Праверка URL сервера"
+
+msgctxt "#30377"
+msgid "Sending request"
+msgstr "Адпраўка запыту"
+
+msgctxt "#30378"
+msgid "Persist user details"
+msgstr "Захоўваць даныя карыстальніка"
+
+msgctxt "#30379"
+msgid "External subtitle prompt"
+msgstr "Запыт знешніх субтытраў"
+
+msgctxt "#30380"
+msgid "Never"
+msgstr "Ніколі"
+
+msgctxt "#30381"
+msgid "More than one"
+msgstr "Больш за адзін"
+
+msgctxt "#30382"
+msgid "Always"
+msgstr "Заўсёды"
+
+msgctxt "#30383"
+msgid "System - "
+msgstr "Сістэма -"
+
+msgctxt "#30384"
+msgid "Random movies interval minutes (0 = disabled)"
+msgstr "Інтэрвал выпадковых фільмаў у хвілінах (0 = адключана)"
+
+msgctxt "#30385"
+msgid "Existing images before delete : "
+msgstr "Існуючыя выявы перад выдаленнем :"
+
+msgctxt "#30386"
+msgid "Unused Jellyfin images : "
+msgstr "Невыкарыстаныя выявы Jellyfin :"
+
+msgctxt "#30387"
+msgid "Unused images removed : "
+msgstr "Выдаленыя невыкарыстаныя выявы :"
+
+msgctxt "#30388"
+msgid "Server details"
+msgstr "Даныя сервера"
+
+msgctxt "#30389"
+msgid "User details"
+msgstr "Даныя карыстальніка"
+
+msgctxt "#30390"
+msgid "Protocol"
+msgstr "Пратакол"
+
+msgctxt "#30391"
+msgid "HTTP"
+msgstr "HTTP"
+
+msgctxt "#30392"
+msgid "HTTPS"
+msgstr "HTTPS"
+
+msgctxt "#30393"
+msgid "Clear Cache Result"
+msgstr "Вынік ачысткі кэша"
+
+msgctxt "#30394"
+msgid "Cache files deleted"
+msgstr "Файлы кэша выдалены"
+
+msgctxt "#30395"
+msgid "Clear cached server data"
+msgstr "Ачысціць кэшаваныя даныя сервера"
+
+msgctxt "#30397"
+msgid " - Pages"
+msgstr "- Старонкі"
+
+msgctxt "#30398"
+msgid "Refresh Jellyfin Metadata"
+msgstr "Абнавіць метаданыя Jellyfin"
+
+msgctxt "#30399"
+msgid "Hide"
+msgstr "Схаваць"
+
+msgctxt "#30400"
+msgid "Cache images interval minutes (0 = disabled)"
+msgstr "Інтэрвал кэшавання выяў у хвілінах (0 = адключана)"
+
+msgctxt "#30401"
+msgid "Info"
+msgstr "Інфармацыя"
+
+msgctxt "#30403"
+msgid "Movies - Recommendations"
+msgstr "Фільмы - Рэкамендацыі"
+
+msgctxt "#30404"
+msgid " - A-Z"
+msgstr "- А-Я"
+
+msgctxt "#30405"
+msgid " - Show All"
+msgstr "- Паказаць усе"
+
+msgctxt "#30406"
+msgid "Jellyfin Libraries"
+msgstr "Бібліятэкі Jellyfin"
+
+msgctxt "#30407"
+msgid "Global Lists"
+msgstr "Глабальныя спісы"
+
+msgctxt "#30408"
+msgid "Custom Widgets"
+msgstr "Карыстальніцкія віджэты"
+
+msgctxt "#30409"
+msgid "Add-on Actions"
+msgstr "Дзеянні дапаўненняў"
+
+msgctxt "#30410"
+msgid " - Collections"
+msgstr "- Калекцыі"
+
+msgctxt "#30411"
+msgid " - Years"
+msgstr "- Гады"
+
+msgctxt "#30412"
+msgid " - Decades"
+msgstr "- Дзесяцігоддзі"
+
+msgctxt "#30413"
+msgid " - Tags"
+msgstr "- Тэгі"
+
+msgctxt "#30414"
+msgid " - Favorites"
+msgstr "- Абраныя"
+
+msgctxt "#30415"
+msgid " - Favorite Collections"
+msgstr "- Абраныя калекцыі"
+
+msgctxt "#30416"
+msgid "HTTP timeout seconds"
+msgstr "Тайм-аўт HTTP у секундах"
+
+msgctxt "#30417"
+msgid "You do not have permision to delete this item"
+msgstr "У вас няма дазволу на выдаленне гэтага элемента"
+
+msgctxt "#30418"
+msgid "Audio bitrate (Kbits)"
+msgstr "Бітрэйт аўдыя (Кбіт/с)"
+
+msgctxt "#30419"
+msgid "Audio codec"
+msgstr "Кодэк аўдыя"
+
+msgctxt "#30420"
+msgid "Audio max channels"
+msgstr "Макс. колькасць каналаў аўдыя"
+
+msgctxt "#30421"
+msgid "Views"
+msgstr "Прагляды"
+
+msgctxt "#30422"
+msgid "Sorting"
+msgstr "Сартаванне"
+
+msgctxt "#30423"
+msgid "NotSet"
+msgstr "Не зададзена"
+
+msgctxt "#30424"
+msgid "Default"
+msgstr "Прадвызначана"
+
+msgctxt "#30425"
+msgid "Year"
+msgstr "Год"
+
+msgctxt "#30426"
+msgid "Title"
+msgstr "Назва"
+
+msgctxt "#30427"
+msgid "Added"
+msgstr "Дададзена"
+
+msgctxt "#30428"
+msgid "Rating"
+msgstr "Рэйтынг"
+
+msgctxt "#30429"
+msgid "Genre"
+msgstr "Жанр"
+
+msgctxt "#30430"
+msgid "Label"
+msgstr "Метка"
+
+msgctxt "#30431"
+msgid "Seasons"
+msgstr "Сезоны"
+
+msgctxt "#30432"
+msgid "Hide watched items in lists"
+msgstr "Схаваць прагледжаныя элементы ў спісах"
+
+msgctxt "#30433"
+msgid "Allow direct file playback"
+msgstr "Дазволіць прамое прайграванне файлаў"
+
+msgctxt "#30434"
+msgid "Force transcode stream bitrate (Kbits)"
+msgstr "Прымусовы бітрэйт транскадавання (Кбіт/с)"
+
+msgctxt "#30435"
+msgid "Connection speed test"
+msgstr "Тэст хуткасці злучэння"
+
+msgctxt "#30436"
+msgid "Speed test data size (MB)"
+msgstr "Памер даных для тэсту хуткасці (МБ)"
+
+msgctxt "#30437"
+msgid "Playback options"
+msgstr "Параметры прайгравання"
+
+msgctxt "#30438"
+msgid "Play cinema intros"
+msgstr "Прайграваць кінаўступы"
+
+msgctxt "#30439"
+msgid "Show play next episode at time left in seconds"
+msgstr "Паказваць наступны эпізод за секунд да канца"
+
+msgctxt "#30440"
+msgid "Play next"
+msgstr "Прайграць наступны"
+
+msgctxt "#30441"
+msgid "Use cached widget data"
+msgstr "Выкарыстоўваць кэшаваныя даныя віджэта"
+
+msgctxt "#30442"
+msgid "Simple new content check"
+msgstr "Простая праверка новага змесціва"
+
+msgctxt "#30443"
+msgid "Quick Connect"
+msgstr "Хуткае падключэнне"
+
+msgctxt "#30444"
+msgid "Login using Quick Connect"
+msgstr "Увайсці праз хуткае падключэнне"
+
+msgctxt "#30445"
+msgid "Continue Watching"
+msgstr "Працягнуць прагляд"
+
+msgctxt "#30446"
+msgid "There was an error logging in"
+msgstr "Падчас уваходу ўзнікла памылка"
+
+msgctxt "#30447"
+msgid "Max Play Queue Size"
+msgstr "Максімальны памер чаргі прайгравання"
+
+msgctxt "#30448"
+msgid "Shuffle"
+msgstr "Перамяшаць"
+
+msgctxt "#30449"
+msgid "Instant Mix"
+msgstr "Імгненны мікс"
+
+msgctxt "#30450"
+msgid "Next Up Rewatching"
+msgstr "Наступнае пераглядванне"
+
+msgctxt "#30451"
+msgid "Rewatch Days (0 = Disabled)"
+msgstr "Дні перагляду (0 = адключана)"
+
+msgctxt "#30452"
+msgid "Combine instead of replace (might cause slow-down)"
+msgstr "Аб'яднаць замест замены (можа запаволіць працу)"
+
+msgctxt "#30453"
+msgid "Hide number of items to show on entry title"
+msgstr "Схаваць колькасць элементаў у загалоўку запісу"
+
+msgctxt "#30454"
+msgid " - Totally Unwatched"
+msgstr " - Цалкам непрагледжана"
+
+msgctxt "#30455"
+msgid "TV Shows - Random"
+msgstr "Тэлесерыялы - выпадкова"
+
+msgctxt "#30456"
+msgid "All - Random"
+msgstr "Усё - выпадкова"
+
+msgctxt "#30457"
+msgid "All - Recently Added"
+msgstr "Усё - нядаўна дададзенае"
+
+msgctxt "#30458"
+msgid "All - Favorites"
+msgstr "Усё - абранае"
+
+msgctxt "#30666"
+msgid "Segment Skipper"
+msgstr "Прапуск сегментаў"
+
+msgctxt "#30667"
+msgid "Action to take"
+msgstr "Дзеянне"
+
+msgctxt "#30670"
+msgid "Intro Skipper"
+msgstr "Прапуск уступу"
+
+msgctxt "#30671"
+msgid "Credit Skipper"
+msgstr "Прапуск тытраў"
+
+msgctxt "#30672"
+msgid "Skip"
+msgstr "Прапусціць"
+
+msgctxt "#30673"
+msgid "Ask"
+msgstr "Спытаць"
+
+msgctxt "#30674"
+msgid "Do Nothing"
+msgstr "Нічога не рабіць"
+
+msgctxt "#30675"
+msgid "Commercial Skipper"
+msgstr "Прапуск рэкламы"
+
+msgctxt "#30676"
+msgid "Preview Skipper"
+msgstr "Прапуск прэв'ю"
+
+msgctxt "#30677"
+msgid "Recap Skipper"
+msgstr "Прапуск напаміну"
+
+msgctxt "#30678"
+msgid "TV Shows per page"
+msgstr "Тэлесерыялаў на старонцы"
+
+msgctxt "#30679"
+msgid "Quick Connect: Enter code {} on another device to authorize"
+msgstr "Хуткае падключэнне: увядзіце код {} на іншай прыладзе для аўтарызацыі"
+
+msgctxt "#30680"
+msgid "Waiting for authorization... ({}/{})"
+msgstr "Чаканне аўтарызацыі... ({}/{})"
+
+msgctxt "#30681"
+msgid "Quick Connect authentication failed. Please try again."
+msgstr "Памылка аўтэнтыфікацыі хуткага падключэння. Паспрабуйце яшчэ раз."
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Час хуткага падключэння скончыўся. Паспрабуйце яшчэ раз."
