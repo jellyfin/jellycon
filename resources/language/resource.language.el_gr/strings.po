@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-12-31 00:05+0000\n"
-"Last-Translator: Stelios Karakapzoudis <stelioskpz@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 04:49+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Greek <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/el/>\n"
 "Language: el_gr\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30000"
 msgid "Host"
@@ -1196,3 +1196,64 @@ msgstr "Παράβλεψη Τίτλων Τέλους"
 msgctxt "#30672"
 msgid "Skip"
 msgstr "Παράβλεψη"
+
+msgctxt "#30454"
+msgid " - Totally Unwatched"
+msgstr " - Εντελώς μη παρακολουθημένα"
+
+msgctxt "#30666"
+msgid "Segment Skipper"
+msgstr "Παράλειψη τμημάτων"
+
+msgctxt "#30667"
+msgid "Action to take"
+msgstr "Ενέργεια προς εκτέλεση"
+
+msgctxt "#30668"
+msgid "Start Offset (seconds)"
+msgstr "Μετατόπιση έναρξης (δευτερόλεπτα)"
+
+msgctxt "#30669"
+msgid "End Offset (seconds)"
+msgstr "Μετατόπιση λήξης (δευτερόλεπτα)"
+
+msgctxt "#30673"
+msgid "Ask"
+msgstr "Ερώτηση"
+
+msgctxt "#30674"
+msgid "Do Nothing"
+msgstr "Καμία ενέργεια"
+
+msgctxt "#30675"
+msgid "Commercial Skipper"
+msgstr "Παράλειψη διαφημίσεων"
+
+msgctxt "#30676"
+msgid "Preview Skipper"
+msgstr "Παράλειψη προεπισκοπήσεων"
+
+msgctxt "#30677"
+msgid "Recap Skipper"
+msgstr "Παράλειψη ανακεφαλαίωσης"
+
+msgctxt "#30678"
+msgid "TV Shows per page"
+msgstr "Τηλεοπτικές σειρές ανά σελίδα"
+
+msgctxt "#30679"
+msgid "Quick Connect: Enter code {} on another device to authorize"
+msgstr ""
+"Quick Connect: Εισαγάγετε τον κωδικό {} σε άλλη συσκευή για εξουσιοδότηση"
+
+msgctxt "#30680"
+msgid "Waiting for authorization... ({}/{})"
+msgstr "Αναμονή για εξουσιοδότηση... ({}/{})"
+
+msgctxt "#30681"
+msgid "Quick Connect authentication failed. Please try again."
+msgstr "Η πιστοποίηση Quick Connect απέτυχε. Δοκιμάστε ξανά."
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Το Quick Connect έληξε λόγω χρονικού ορίου. Δοκιμάστε ξανά."
