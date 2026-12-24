@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-07-29 17:15+0000\n"
-"Last-Translator: Yunseo Jung <samsunghappytree123@naver.com>\n"
+"PO-Revision-Date: 2026-12-25 04:49+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Korean <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/ko/>\n"
 "Language: ko_kr\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30006"
 msgid "Password"
@@ -394,3 +394,846 @@ msgstr "본 것으로 표시해제"
 msgctxt "#30272"
 msgid "Set Favourite"
 msgstr "즐겨찾기 설정"
+
+msgctxt "#30010"
+msgid "Number of performance profiles to capture"
+msgstr "캡처할 성능 프로필 수"
+
+msgctxt "#30014"
+msgid "Jellyfin"
+msgstr "Jellyfin"
+
+msgctxt "#30020"
+msgid "Flatten single season"
+msgstr "단일 시즌 평탄화"
+
+msgctxt "#30063"
+msgid "N/A"
+msgstr "N/A"
+
+msgctxt "#30217"
+msgid "Prompt to delete episode after %"
+msgstr "% 후 에피소드 삭제 확인"
+
+msgctxt "#30219"
+msgid " - Prompt before play"
+msgstr "- 재생 전 확인"
+
+msgctxt "#30220"
+msgid "Prompt to delete movie after %"
+msgstr "% 후 영화 삭제 확인"
+
+msgctxt "#30225"
+msgid "Interface Mode"
+msgstr "인터페이스 모드"
+
+msgctxt "#30226"
+msgid "Default"
+msgstr "기본"
+
+msgctxt "#30227"
+msgid "Simple"
+msgstr "간단"
+
+msgctxt "#30242"
+msgid "Force transcode av1"
+msgstr "av1 강제 트랜스코딩"
+
+msgctxt "#30260"
+msgid "BoxSets"
+msgstr "박스 세트"
+
+msgctxt "#30265"
+msgid "Episodes - Next Up"
+msgstr "에피소드 - 다음 에피소드"
+
+msgctxt "#30273"
+msgid "Unset Favourite"
+msgstr "즐겨찾기 해제"
+
+msgctxt "#30274"
+msgid "Delete"
+msgstr "삭제"
+
+msgctxt "#30275"
+msgid "Force Transcode"
+msgstr "강제 트랜스코딩"
+
+msgctxt "#30276"
+msgid "Extra Resume Prompt Detected"
+msgstr "추가 재개 확인 감지됨"
+
+msgctxt "#30277"
+msgid "JellyCon needs to prompt for resume on partily played items, Kodi can also prompt, this can cause a double prompt. Do you want to remove the double prompt?"
+msgstr ""
+"JellyCon은 부분적으로 시청한 항목에 대해 재개 확인을 표시해야 하며, Kodi도 "
+"확인을 표시할 수 있어 이중 확인이 발생할 수 있습니다. 이중 확인을 "
+"제거하시겠습니까?"
+
+msgctxt "#30278"
+msgid " - Next Up"
+msgstr "- 다음 에피소드"
+
+msgctxt "#30279"
+msgid "TV Shows - Unwatched"
+msgstr "TV 프로그램 - 시청하지 않음"
+
+msgctxt "#30280"
+msgid "Missing Title"
+msgstr "제목 누락"
+
+msgctxt "#30281"
+msgid "Refresh Cached Images"
+msgstr "캐시된 이미지 새로 고침"
+
+msgctxt "#30282"
+msgid "No Jellyfin servers detected on your local network."
+msgstr "로컬 네트워크에서 Jellyfin 서버를 찾을 수 없습니다."
+
+msgctxt "#30283"
+msgid "Play Next Episode?"
+msgstr "다음 에피소드를 재생하시겠습니까?"
+
+msgctxt "#30285"
+msgid " - Unwatched"
+msgstr "- 시청하지 않음"
+
+msgctxt "#30286"
+msgid "Movies - Unwatched"
+msgstr "영화 - 시청하지 않음"
+
+msgctxt "#30287"
+msgid "TV Shows - Latest"
+msgstr "TV 프로그램 - 최신"
+
+msgctxt "#30288"
+msgid " - Latest"
+msgstr "- 최신"
+
+msgctxt "#30289"
+msgid "TV Shows - Genres"
+msgstr "TV 프로그램 - 장르"
+
+msgctxt "#30290"
+msgid "All"
+msgstr "전체"
+
+msgctxt "#30291"
+msgid "Select Audio Stream"
+msgstr "오디오 스트림 선택"
+
+msgctxt "#30292"
+msgid "Select Subtitle Stream"
+msgstr "자막 스트림 선택"
+
+msgctxt "#30293"
+msgid "Cache images"
+msgstr "이미지 캐시"
+
+msgctxt "#30294"
+msgid "Notice"
+msgstr "알림"
+
+msgctxt "#30295"
+msgid "To use this feature you need HTTP control enabled"
+msgstr "이 기능을 사용하려면 HTTP 제어를 활성화해야 합니다"
+
+msgctxt "#30296"
+msgid "Delete"
+msgstr "삭제"
+
+msgctxt "#30297"
+msgid "Delete unused images?"
+msgstr "사용하지 않는 이미지를 삭제하시겠습니까?"
+
+msgctxt "#30298"
+msgid "Deleting Kodi Images"
+msgstr "Kodi 이미지 삭제 중"
+
+msgctxt "#30299"
+msgid "Cache Images"
+msgstr "이미지 캐시"
+
+msgctxt "#30300"
+msgid "Cache all Jellyfin images as local Kodi images?"
+msgstr "모든 Jellyfin 이미지를 로컬 Kodi 이미지로 캐시하시겠습니까?"
+
+msgctxt "#30301"
+msgid "Caching Images"
+msgstr "이미지 캐시 중"
+
+msgctxt "#30302"
+msgid "Existing images : "
+msgstr "기존 이미지 :"
+
+msgctxt "#30303"
+msgid "Missing Jellyfin images : "
+msgstr "누락된 Jellyfin 이미지 :"
+
+msgctxt "#30304"
+msgid "Cached Jellyfin images : "
+msgstr "캐시된 Jellyfin 이미지 :"
+
+msgctxt "#30305"
+msgid "Not Found"
+msgstr "찾을 수 없음"
+
+msgctxt "#30306"
+msgid "Playback starting"
+msgstr "재생 시작 중"
+
+msgctxt "#30307"
+msgid "Play Trailer"
+msgstr "예고편 재생"
+
+msgctxt "#30308"
+msgid "Select Trailer"
+msgstr "예고편 선택"
+
+msgctxt "#30309"
+msgid "Select Media Source"
+msgstr "미디어 소스 선택"
+
+msgctxt "#30310"
+msgid "Enable Jellyfin remote control"
+msgstr "Jellyfin 원격 제어 활성화"
+
+msgctxt "#30311"
+msgid "Library - "
+msgstr "라이브러리 -"
+
+msgctxt "#30312"
+msgid "All - "
+msgstr "전체 -"
+
+msgctxt "#30313"
+msgid "Menu"
+msgstr "메뉴"
+
+msgctxt "#30314"
+msgid "Play"
+msgstr "재생"
+
+msgctxt "#30315"
+msgid "Suppress notifications for connection errors"
+msgstr "연결 오류 알림 숨기기"
+
+msgctxt "#30316"
+msgid "Connection Error"
+msgstr "연결 오류"
+
+msgctxt "#30317"
+msgid "Play All"
+msgstr "모두 재생"
+
+msgctxt "#30318"
+msgid "Music - Albums"
+msgstr "음악 - 앨범"
+
+msgctxt "#30320"
+msgid " - Albums"
+msgstr "- 앨범"
+
+msgctxt "#30322"
+msgid "Auto resume"
+msgstr "자동 재개"
+
+msgctxt "#30323"
+msgid "Artists"
+msgstr "아티스트"
+
+msgctxt "#30325"
+msgid " - Genres"
+msgstr "- 장르"
+
+msgctxt "#30327"
+msgid "Go To Season"
+msgstr "시즌으로 이동"
+
+msgctxt "#30328"
+msgid "Show empty folders (shows, seasons, collections)"
+msgstr "빈 폴더 표시 (프로그램, 시즌, 컬렉션)"
+
+msgctxt "#30329"
+msgid "Screensaver"
+msgstr "화면 보호기"
+
+msgctxt "#30330"
+msgid "Show change user dialog"
+msgstr "사용자 변경 대화 상자 표시"
+
+msgctxt "#30331"
+msgid "Movies per page"
+msgstr "페이지당 영화 수"
+
+msgctxt "#30332"
+msgid "Stop media playback on screensaver activation"
+msgstr "화면 보호기 활성화 시 미디어 재생 중지"
+
+msgctxt "#30333"
+msgid "Cache artwork in the background"
+msgstr "백그라운드에서 아트워크 캐시"
+
+msgctxt "#30334"
+msgid "Use JellyCon context menu"
+msgstr "JellyCon 컨텍스트 메뉴 사용"
+
+msgctxt "#30337"
+msgid "Song"
+msgstr "노래"
+
+msgctxt "#30338"
+msgid "Album"
+msgstr "앨범"
+
+msgctxt "#30339"
+msgid "Person"
+msgstr "인물"
+
+msgctxt "#30340"
+msgid "Group movies into collections"
+msgstr "영화를 컬렉션으로 그룹화"
+
+msgctxt "#30341"
+msgid "Background image update interval (0 = disabled)"
+msgstr "배경 이미지 업데이트 간격 (0 = 비활성화)"
+
+msgctxt "#30342"
+msgid "New content check interval (0 = disabled)"
+msgstr "새 콘텐츠 확인 간격 (0 = 비활성화)"
+
+msgctxt "#30343"
+msgid "Changes Require Kodi Restart"
+msgstr "변경 사항을 적용하려면 Kodi 재시작 필요"
+
+msgctxt "#30344"
+msgid "Number of images removed from cache"
+msgstr "캐시에서 제거된 이미지 수"
+
+msgctxt "#30345"
+msgid "Cache Jellyfin server data requests"
+msgstr "Jellyfin 서버 데이터 요청 캐시"
+
+msgctxt "#30346"
+msgid "Deleteing Cached Images"
+msgstr "캐시된 이미지 삭제 중"
+
+msgctxt "#30347"
+msgid "Getting Existing Images"
+msgstr "기존 이미지 가져오는 중"
+
+msgctxt "#30348"
+msgid "Add user ratings"
+msgstr "사용자 평점 추가"
+
+msgctxt "#30349"
+msgid " - Recently Played"
+msgstr "- 최근 재생"
+
+msgctxt "#30350"
+msgid "Music - Recently Added"
+msgstr "음악 - 최근 추가"
+
+msgctxt "#30351"
+msgid "Music - Recently Played"
+msgstr "음악 - 최근 재생"
+
+msgctxt "#30352"
+msgid "Music - Frequently Played"
+msgstr "음악 - 자주 재생"
+
+msgctxt "#30319"
+msgid "Music - All Album Artists"
+msgstr "음악 - 모든 앨범 아티스트"
+
+msgctxt "#30321"
+msgid " - Album Artists"
+msgstr "- 앨범 아티스트"
+
+msgctxt "#30353"
+msgid " - Frequently Played"
+msgstr "- 자주 재생"
+
+msgctxt "#30354"
+msgid "Go To Series"
+msgstr "시리즈로 이동"
+
+msgctxt "#30355"
+msgid "Kodi Settings->Services->Allow remote control via HTTP"
+msgstr "Kodi 설정->서비스->HTTP를 통한 원격 제어 허용"
+
+msgctxt "#30356"
+msgid "Loading existing image list"
+msgstr "기존 이미지 목록 로드 중"
+
+msgctxt "#30357"
+msgid "Processing existing image list"
+msgstr "기존 이미지 목록 처리 중"
+
+msgctxt "#30358"
+msgid "Retreiving remote image list"
+msgstr "원격 이미지 목록 가져오는 중"
+
+msgctxt "#30359"
+msgid "Building full image list"
+msgstr "전체 이미지 목록 작성 중"
+
+msgctxt "#30360"
+msgid " - Channels"
+msgstr "- 채널"
+
+msgctxt "#30361"
+msgid " - Programs"
+msgstr "- 프로그램"
+
+msgctxt "#30362"
+msgid " - Recordings"
+msgstr "- 녹화"
+
+msgctxt "#30363"
+msgid "Save Password?"
+msgstr "비밀번호를 저장하시겠습니까?"
+
+msgctxt "#30364"
+msgid "Do you want to save the password?"
+msgstr "비밀번호를 저장하시겠습니까?"
+
+msgctxt "#30365"
+msgid "Manual Login"
+msgstr "수동 로그인"
+
+msgctxt "#30366"
+msgid "Manually enter user details"
+msgstr "사용자 정보를 수동으로 입력"
+
+msgctxt "#30367"
+msgid "Allow fast user switching password saving"
+msgstr "빠른 사용자 전환 시 비밀번호 저장 허용"
+
+msgctxt "#30368"
+msgid "Clear Password?"
+msgstr "비밀번호를 지우시겠습니까?"
+
+msgctxt "#30369"
+msgid "Do you want to clear your saved password?"
+msgstr "저장된 비밀번호를 지우시겠습니까?"
+
+msgctxt "#30370"
+msgid "Do you want to manually enter a server url?"
+msgstr "서버 URL을 수동으로 입력하시겠습니까?"
+
+msgctxt "#30371"
+msgid "Could not connect to the URL you entered, do you want to try again?"
+msgstr "입력한 URL에 연결할 수 없습니다. 다시 시도하시겠습니까?"
+
+msgctxt "#30372"
+msgid "Server URL"
+msgstr "서버 URL"
+
+msgctxt "#30373"
+msgid "Scanning for local servers"
+msgstr "로컬 서버 검색 중"
+
+msgctxt "#30374"
+msgid "Sending request"
+msgstr "요청 전송 중"
+
+msgctxt "#30375"
+msgid "Receiving data packet"
+msgstr "데이터 패킷 수신 중"
+
+msgctxt "#30376"
+msgid "Checking server url"
+msgstr "서버 URL 확인 중"
+
+msgctxt "#30377"
+msgid "Sending request"
+msgstr "요청 전송 중"
+
+msgctxt "#30378"
+msgid "Persist user details"
+msgstr "사용자 정보 유지"
+
+msgctxt "#30379"
+msgid "External subtitle prompt"
+msgstr "외부 자막 프롬프트"
+
+msgctxt "#30380"
+msgid "Never"
+msgstr "안 함"
+
+msgctxt "#30381"
+msgid "More than one"
+msgstr "둘 이상"
+
+msgctxt "#30382"
+msgid "Always"
+msgstr "항상"
+
+msgctxt "#30383"
+msgid "System - "
+msgstr "시스템 -"
+
+msgctxt "#30384"
+msgid "Random movies interval minutes (0 = disabled)"
+msgstr "랜덤 영화 간격(분) (0 = 비활성화)"
+
+msgctxt "#30385"
+msgid "Existing images before delete : "
+msgstr "삭제 전 기존 이미지 :"
+
+msgctxt "#30386"
+msgid "Unused Jellyfin images : "
+msgstr "사용하지 않는 Jellyfin 이미지 :"
+
+msgctxt "#30387"
+msgid "Unused images removed : "
+msgstr "사용하지 않는 이미지 삭제됨 :"
+
+msgctxt "#30388"
+msgid "Server details"
+msgstr "서버 정보"
+
+msgctxt "#30389"
+msgid "User details"
+msgstr "사용자 정보"
+
+msgctxt "#30390"
+msgid "Protocol"
+msgstr "프로토콜"
+
+msgctxt "#30391"
+msgid "HTTP"
+msgstr "HTTP"
+
+msgctxt "#30392"
+msgid "HTTPS"
+msgstr "HTTPS"
+
+msgctxt "#30393"
+msgid "Clear Cache Result"
+msgstr "캐시 지우기 결과"
+
+msgctxt "#30394"
+msgid "Cache files deleted"
+msgstr "캐시 파일 삭제됨"
+
+msgctxt "#30395"
+msgid "Clear cached server data"
+msgstr "캐시된 서버 데이터 지우기"
+
+msgctxt "#30397"
+msgid " - Pages"
+msgstr "- 페이지"
+
+msgctxt "#30398"
+msgid "Refresh Jellyfin Metadata"
+msgstr "Jellyfin 메타데이터 새로 고침"
+
+msgctxt "#30399"
+msgid "Hide"
+msgstr "숨기기"
+
+msgctxt "#30400"
+msgid "Cache images interval minutes (0 = disabled)"
+msgstr "이미지 캐시 간격(분) (0 = 비활성화)"
+
+msgctxt "#30401"
+msgid "Info"
+msgstr "정보"
+
+msgctxt "#30402"
+msgid "Add to Kodi Playlist"
+msgstr "Kodi 재생 목록에 추가"
+
+msgctxt "#30403"
+msgid "Movies - Recommendations"
+msgstr "영화 - 추천"
+
+msgctxt "#30404"
+msgid " - A-Z"
+msgstr "- A-Z"
+
+msgctxt "#30405"
+msgid " - Show All"
+msgstr "- 모두 표시"
+
+msgctxt "#30406"
+msgid "Jellyfin Libraries"
+msgstr "Jellyfin 라이브러리"
+
+msgctxt "#30407"
+msgid "Global Lists"
+msgstr "전역 목록"
+
+msgctxt "#30408"
+msgid "Custom Widgets"
+msgstr "사용자 지정 위젯"
+
+msgctxt "#30409"
+msgid "Add-on Actions"
+msgstr "애드온 작업"
+
+msgctxt "#30410"
+msgid " - Collections"
+msgstr "- 컬렉션"
+
+msgctxt "#30411"
+msgid " - Years"
+msgstr "- 연도"
+
+msgctxt "#30412"
+msgid " - Decades"
+msgstr "- 연대"
+
+msgctxt "#30413"
+msgid " - Tags"
+msgstr "- 태그"
+
+msgctxt "#30414"
+msgid " - Favorites"
+msgstr "- 즐겨찾기"
+
+msgctxt "#30415"
+msgid " - Favorite Collections"
+msgstr "- 즐겨찾는 컬렉션"
+
+msgctxt "#30416"
+msgid "HTTP timeout seconds"
+msgstr "HTTP 시간 초과(초)"
+
+msgctxt "#30417"
+msgid "You do not have permision to delete this item"
+msgstr "이 항목을 삭제할 권한이 없습니다"
+
+msgctxt "#30418"
+msgid "Audio bitrate (Kbits)"
+msgstr "오디오 비트레이트(Kbits)"
+
+msgctxt "#30419"
+msgid "Audio codec"
+msgstr "오디오 코덱"
+
+msgctxt "#30420"
+msgid "Audio max channels"
+msgstr "오디오 최대 채널"
+
+msgctxt "#30421"
+msgid "Views"
+msgstr "보기"
+
+msgctxt "#30422"
+msgid "Sorting"
+msgstr "정렬"
+
+msgctxt "#30423"
+msgid "NotSet"
+msgstr "설정 안 됨"
+
+msgctxt "#30424"
+msgid "Default"
+msgstr "기본값"
+
+msgctxt "#30425"
+msgid "Year"
+msgstr "연도"
+
+msgctxt "#30426"
+msgid "Title"
+msgstr "제목"
+
+msgctxt "#30427"
+msgid "Added"
+msgstr "추가됨"
+
+msgctxt "#30428"
+msgid "Rating"
+msgstr "평점"
+
+msgctxt "#30429"
+msgid "Genre"
+msgstr "장르"
+
+msgctxt "#30430"
+msgid "Label"
+msgstr "레이블"
+
+msgctxt "#30431"
+msgid "Seasons"
+msgstr "시즌"
+
+msgctxt "#30432"
+msgid "Hide watched items in lists"
+msgstr "목록에서 시청한 항목 숨기기"
+
+msgctxt "#30433"
+msgid "Allow direct file playback"
+msgstr "직접 파일 재생 허용"
+
+msgctxt "#30434"
+msgid "Force transcode stream bitrate (Kbits)"
+msgstr "스트림 비트레이트 강제 트랜스코딩 (Kbits)"
+
+msgctxt "#30435"
+msgid "Connection speed test"
+msgstr "연결 속도 테스트"
+
+msgctxt "#30436"
+msgid "Speed test data size (MB)"
+msgstr "속도 테스트 데이터 크기 (MB)"
+
+msgctxt "#30437"
+msgid "Playback options"
+msgstr "재생 옵션"
+
+msgctxt "#30438"
+msgid "Play cinema intros"
+msgstr "극장 인트로 재생"
+
+msgctxt "#30439"
+msgid "Show play next episode at time left in seconds"
+msgstr "남은 시간(초)에 다음 에피소드 재생 표시"
+
+msgctxt "#30440"
+msgid "Play next"
+msgstr "다음 재생"
+
+msgctxt "#30441"
+msgid "Use cached widget data"
+msgstr "캐시된 위젯 데이터 사용"
+
+msgctxt "#30442"
+msgid "Simple new content check"
+msgstr "간단한 새 콘텐츠 확인"
+
+msgctxt "#30443"
+msgid "Quick Connect"
+msgstr "빠른 연결"
+
+msgctxt "#30444"
+msgid "Login using Quick Connect"
+msgstr "빠른 연결로 로그인"
+
+msgctxt "#30445"
+msgid "Continue Watching"
+msgstr "계속 시청하기"
+
+msgctxt "#30446"
+msgid "There was an error logging in"
+msgstr "로그인 중 오류가 발생했습니다"
+
+msgctxt "#30447"
+msgid "Max Play Queue Size"
+msgstr "최대 재생 대기열 크기"
+
+msgctxt "#30448"
+msgid "Shuffle"
+msgstr "셔플"
+
+msgctxt "#30449"
+msgid "Instant Mix"
+msgstr "즉석 믹스"
+
+msgctxt "#30450"
+msgid "Next Up Rewatching"
+msgstr "다음 재시청"
+
+msgctxt "#30451"
+msgid "Rewatch Days (0 = Disabled)"
+msgstr "재시청 일수 (0 = 비활성화)"
+
+msgctxt "#30452"
+msgid "Combine instead of replace (might cause slow-down)"
+msgstr "교체 대신 결합 (속도가 느려질 수 있음)"
+
+msgctxt "#30453"
+msgid "Hide number of items to show on entry title"
+msgstr "항목 제목에 표시할 항목 수 숨기기"
+
+msgctxt "#30454"
+msgid " - Totally Unwatched"
+msgstr " - 완전히 시청하지 않음"
+
+msgctxt "#30455"
+msgid "TV Shows - Random"
+msgstr "TV 프로그램 - 랜덤"
+
+msgctxt "#30456"
+msgid "All - Random"
+msgstr "전체 - 랜덤"
+
+msgctxt "#30457"
+msgid "All - Recently Added"
+msgstr "전체 - 최근 추가됨"
+
+msgctxt "#30458"
+msgid "All - Favorites"
+msgstr "전체 - 즐겨찾기"
+
+msgctxt "#30666"
+msgid "Segment Skipper"
+msgstr "구간 건너뛰기"
+
+msgctxt "#30667"
+msgid "Action to take"
+msgstr "수행할 작업"
+
+msgctxt "#30668"
+msgid "Start Offset (seconds)"
+msgstr "시작 오프셋 (초)"
+
+msgctxt "#30669"
+msgid "End Offset (seconds)"
+msgstr "종료 오프셋 (초)"
+
+msgctxt "#30670"
+msgid "Intro Skipper"
+msgstr "인트로 건너뛰기"
+
+msgctxt "#30671"
+msgid "Credit Skipper"
+msgstr "크레딧 건너뛰기"
+
+msgctxt "#30672"
+msgid "Skip"
+msgstr "건너뛰기"
+
+msgctxt "#30673"
+msgid "Ask"
+msgstr "묻기"
+
+msgctxt "#30674"
+msgid "Do Nothing"
+msgstr "아무것도 하지 않음"
+
+msgctxt "#30675"
+msgid "Commercial Skipper"
+msgstr "광고 건너뛰기"
+
+msgctxt "#30676"
+msgid "Preview Skipper"
+msgstr "미리보기 건너뛰기"
+
+msgctxt "#30677"
+msgid "Recap Skipper"
+msgstr "요약 건너뛰기"
+
+msgctxt "#30678"
+msgid "TV Shows per page"
+msgstr "페이지당 TV 프로그램 수"
+
+msgctxt "#30679"
+msgid "Quick Connect: Enter code {} on another device to authorize"
+msgstr "빠른 연결: 다른 기기에서 코드 {}를 입력하여 승인하세요"
+
+msgctxt "#30680"
+msgid "Waiting for authorization... ({}/{})"
+msgstr "승인 대기 중... ({}/{})"
+
+msgctxt "#30681"
+msgid "Quick Connect authentication failed. Please try again."
+msgstr "빠른 연결 인증에 실패했습니다. 다시 시도하세요."
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "빠른 연결 시간이 초과되었습니다. 다시 시도하세요."
