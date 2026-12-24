@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-08-10 20:22+0000\n"
-"Last-Translator: WWWesten <wwwesten@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 04:49+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Kazakh <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/kk/>\n"
 "Language: kk\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30371"
 msgid "Could not connect to the URL you entered, do you want to try again?"
@@ -1105,3 +1105,143 @@ msgstr "Oryndauşylar"
 msgctxt "#30445"
 msgid "Continue Watching"
 msgstr "Qaraudy jalğastyru"
+
+msgctxt "#30225"
+msgid "Interface Mode"
+msgstr "Interfeis rejimi"
+
+msgctxt "#30226"
+msgid "Default"
+msgstr "Ädepki"
+
+msgctxt "#30227"
+msgid "Simple"
+msgstr "Qarapaiym"
+
+msgctxt "#30242"
+msgid "Force transcode av1"
+msgstr "av1 kodtauyn mäjbürleu"
+
+msgctxt "#30439"
+msgid "Show play next episode at time left in seconds"
+msgstr "Kelesi telebölımdi qalğan uaqyt sekundpen körsetu"
+
+msgctxt "#30446"
+msgid "There was an error logging in"
+msgstr "Kıru kezinde qatelik boldy"
+
+msgctxt "#30447"
+msgid "Max Play Queue Size"
+msgstr "Oınatu kezegınıñ eñ ülken ölshemı"
+
+msgctxt "#30448"
+msgid "Shuffle"
+msgstr "Aralastyru"
+
+msgctxt "#30449"
+msgid "Instant Mix"
+msgstr "Lezdiq arapa"
+
+msgctxt "#30450"
+msgid "Next Up Rewatching"
+msgstr "Kelesi qaita körilu"
+
+msgctxt "#30451"
+msgid "Rewatch Days (0 = Disabled)"
+msgstr "Qaita körilu künleri (0 = ajyratylğan)"
+
+msgctxt "#30452"
+msgid "Combine instead of replace (might cause slow-down)"
+msgstr "Auyystyru ornyna biriktiru (baiyldauğa äkelui mümkın)"
+
+msgctxt "#30453"
+msgid "Hide number of items to show on entry title"
+msgstr "Kıru atamasynan elementter sanyn jasyru"
+
+msgctxt "#30454"
+msgid " - Totally Unwatched"
+msgstr " - Mülde körilmegen"
+
+msgctxt "#30455"
+msgid "TV Shows - Random"
+msgstr "Telehıikäialar - Kezdeisoq"
+
+msgctxt "#30456"
+msgid "All - Random"
+msgstr "Barlyğy - Kezdeisoq"
+
+msgctxt "#30457"
+msgid "All - Recently Added"
+msgstr "Barlyğy - Jaqynda qosylğan"
+
+msgctxt "#30458"
+msgid "All - Favorites"
+msgstr "Barlyğy - Tañdauly"
+
+msgctxt "#30666"
+msgid "Segment Skipper"
+msgstr "Segmentterdı ötkızıp jiberu"
+
+msgctxt "#30667"
+msgid "Action to take"
+msgstr "Qabyldanatyn äreket"
+
+msgctxt "#30668"
+msgid "Start Offset (seconds)"
+msgstr "Basqyştyñ basy (sekund)"
+
+msgctxt "#30669"
+msgid "End Offset (seconds)"
+msgstr "Basqyştyñ soñy (sekund)"
+
+msgctxt "#30670"
+msgid "Intro Skipper"
+msgstr "Kırıspeni ötkızıp jiberu"
+
+msgctxt "#30671"
+msgid "Credit Skipper"
+msgstr "Titrdi ötkızıp jiberu"
+
+msgctxt "#30672"
+msgid "Skip"
+msgstr "Ötkızıp jiberu"
+
+msgctxt "#30673"
+msgid "Ask"
+msgstr "Surau"
+
+msgctxt "#30674"
+msgid "Do Nothing"
+msgstr "Eşteñe jasaumau"
+
+msgctxt "#30675"
+msgid "Commercial Skipper"
+msgstr "Jarnamany ötkızıp jiberu"
+
+msgctxt "#30676"
+msgid "Preview Skipper"
+msgstr "Aldyn ala körudı ötkızıp jiberu"
+
+msgctxt "#30677"
+msgid "Recap Skipper"
+msgstr "Qorytyndyny ötkızıp jiberu"
+
+msgctxt "#30678"
+msgid "TV Shows per page"
+msgstr "Betke telehıikäialar sany"
+
+msgctxt "#30679"
+msgid "Quick Connect: Enter code {} on another device to authorize"
+msgstr "Jylldam qosu: rūqsat beru üşin basqa qūrylğyda {} kodyn engızıñız"
+
+msgctxt "#30680"
+msgid "Waiting for authorization... ({}/{})"
+msgstr "Rūqsat kütilude... ({}/{})"
+
+msgctxt "#30681"
+msgid "Quick Connect authentication failed. Please try again."
+msgstr "Jylldam qosu autentifikasiasy sätsız boldy. Qaitadan äreket jasañyz."
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Jylldam qosu uaqyty aiaqtaldy. Qaitadan äreket jasañyz."
