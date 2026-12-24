@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-04-02 13:13+0000\n"
-"Last-Translator: Lofuuzi <lather0519@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 04:49+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.jellyfin.org/projects/jellycon/jellycon/zh_Hant/>\n"
 "Language: zh_tw\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30207"
 msgid "Playback"
@@ -1143,3 +1143,95 @@ msgstr "播放選項"
 msgctxt "#30449"
 msgid "Instant Mix"
 msgstr "速成合輯"
+
+msgctxt "#30453"
+msgid "Hide number of items to show on entry title"
+msgstr "隱藏項目標題上顯示的項目數量"
+
+msgctxt "#30454"
+msgid " - Totally Unwatched"
+msgstr " - 完全未觀看"
+
+msgctxt "#30455"
+msgid "TV Shows - Random"
+msgstr "電視節目 - 隨機"
+
+msgctxt "#30456"
+msgid "All - Random"
+msgstr "全部 - 隨機"
+
+msgctxt "#30457"
+msgid "All - Recently Added"
+msgstr "全部 - 最近新增"
+
+msgctxt "#30458"
+msgid "All - Favorites"
+msgstr "全部 - 我的最愛"
+
+msgctxt "#30666"
+msgid "Segment Skipper"
+msgstr "片段跳過器"
+
+msgctxt "#30667"
+msgid "Action to take"
+msgstr "要執行的動作"
+
+msgctxt "#30668"
+msgid "Start Offset (seconds)"
+msgstr "開始偏移 (秒)"
+
+msgctxt "#30669"
+msgid "End Offset (seconds)"
+msgstr "結束偏移 (秒)"
+
+msgctxt "#30670"
+msgid "Intro Skipper"
+msgstr "片頭跳過器"
+
+msgctxt "#30671"
+msgid "Credit Skipper"
+msgstr "片尾名單跳過器"
+
+msgctxt "#30672"
+msgid "Skip"
+msgstr "跳過"
+
+msgctxt "#30673"
+msgid "Ask"
+msgstr "詢問"
+
+msgctxt "#30674"
+msgid "Do Nothing"
+msgstr "不執行任何動作"
+
+msgctxt "#30675"
+msgid "Commercial Skipper"
+msgstr "廣告跳過器"
+
+msgctxt "#30676"
+msgid "Preview Skipper"
+msgstr "預告跳過器"
+
+msgctxt "#30677"
+msgid "Recap Skipper"
+msgstr "前情提要跳過器"
+
+msgctxt "#30678"
+msgid "TV Shows per page"
+msgstr "每頁電視節目數量"
+
+msgctxt "#30679"
+msgid "Quick Connect: Enter code {} on another device to authorize"
+msgstr "Quick Connect：請在另一部裝置上輸入代碼 {} 以進行授權"
+
+msgctxt "#30680"
+msgid "Waiting for authorization... ({}/{})"
+msgstr "正在等待授權... ({}/{})"
+
+msgctxt "#30681"
+msgid "Quick Connect authentication failed. Please try again."
+msgstr "Quick Connect 驗證失敗。請再試一次。"
+
+msgctxt "#30682"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Quick Connect 逾時。請再試一次。"
