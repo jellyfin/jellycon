@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-06-27 05:40+0000\n"
+"PO-Revision-Date: 2026-12-27 22:29+0000\n"
 "Last-Translator: Translation expert <eleceng4ever@hotmail.com>\n"
 "Language-Team: Arabic <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/ar/>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30361"
 msgid " - Programs"
@@ -429,15 +429,15 @@ msgstr "بحث"
 
 msgctxt "#30241"
 msgid "Force transcode mpeg4"
-msgstr "فرض التحويل لتشفير MPEG4"
+msgstr "فرض تحويل تشفير mpeg4"
 
 msgctxt "#30240"
 msgid "Force transcode msmpeg4v3 (divx)"
-msgstr "فرض التحويل لتشفير MS-MPEG4V3 (DivX)"
+msgstr "فرض تحويل تشفير msmpeg4v3 (divx)"
 
 msgctxt "#30239"
 msgid "Force transcode mpeg2"
-msgstr "فرض التحويل لتشفير MPEG2"
+msgstr "فرض تحويل تشفير mpeg2"
 
 msgctxt "#30238"
 msgid "Playback stream options"
@@ -449,7 +449,7 @@ msgstr "ابدأ من البداية"
 
 msgctxt "#30236"
 msgid "Force transcode h265 (hevc)"
-msgstr "فرض التحويل لتشفير H265 (HEVC)"
+msgstr "فرض تحويل تشفير h265 (hevc)"
 
 msgctxt "#30235"
 msgid "Episodes"
@@ -1009,7 +1009,7 @@ msgstr "البروتوكول"
 
 msgctxt "#30242"
 msgid "Force transcode av1"
-msgstr "فرض التحويل لتشفير AV1"
+msgstr "فرض تحويل تشفير av1"
 
 msgctxt "#30333"
 msgid "Cache artwork in the background"
