@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-31 11:05+0000\n"
+"PO-Revision-Date: 2026-12-30 00:29+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.jellyfin.org/projects/jellycon/"
 "jellycon/sv/>\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30283"
 msgid "Play Next Episode?"
@@ -1024,7 +1024,7 @@ msgstr "Oanvända bilder raderade:"
 
 msgctxt "#30376"
 msgid "Checking server url"
-msgstr "Kontrollerar server URL"
+msgstr "Kontrollerar serverns URL"
 
 msgctxt "#30359"
 msgid "Building full image list"
@@ -1044,11 +1044,11 @@ msgstr "Logga in med \"Quick Connect\""
 
 msgctxt "#30434"
 msgid "Force transcode stream bitrate (Kbits)"
-msgstr "manuell transcode stream bitrate (Kbps)"
+msgstr "Tvinga omkodning av strömmens bithastighet (Kbit/s)"
 
 msgctxt "#30436"
 msgid "Speed test data size (MB)"
-msgstr "hastighets test storlek (MB)"
+msgstr "Datamängd för hastighetstest (MB)"
 
 msgctxt "#30438"
 msgid "Play cinema intros"
@@ -1104,7 +1104,7 @@ msgstr "Inte inställd"
 
 msgctxt "#30435"
 msgid "Connection speed test"
-msgstr "hastighets test"
+msgstr "Test av anslutningshastighet"
 
 msgctxt "#30447"
 msgid "Max Play Queue Size"
