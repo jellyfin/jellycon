@@ -714,6 +714,9 @@ def show_info_dialog(params, item=None):
         if not gui_item:
             raise ValueError("could not build list item for {}".format(item_id))
 
+        item_url, list_item, is_folder = gui_item
+        list_item.setPath(item_url)
+
         list_item = gui_item[1]
         # tells the info dialog monitor (info_monitor.py) that the cast is
         # already loaded, so it doesn't intercept this dialog again
