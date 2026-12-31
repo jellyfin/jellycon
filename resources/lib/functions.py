@@ -1002,8 +1002,11 @@ def play_action(params):
     # set all the playback info, this will be picked up by the service
     # the service will then start the playback
 
-    xbmc.Player().stop()
-
+    # Do not stop the player here: the item is not resolved yet, and on
+    # some builds a stop while the plugin is resolving cancels the
+    # pending playback. play_file stops the previous item when it
+    # starts the new one, except on the plugin (setResolvedUrl) path,
+    # where Kodi replaces the playback itself.
     play_info = {}
     play_info["action"] = action
     play_info["item_id"] = item_id

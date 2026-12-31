@@ -506,6 +506,7 @@ def play_file(play_info):
     list_item = set_list_item_props(item_id, list_item, result, server, listitem_props, item_title)
 
     player = xbmc.Player()
+    previous_file = player.getPlayingFile() if player.isPlaying() else None
 
     intro_items = []
     if play_cinema_intros and seek_time == 0:
@@ -514,6 +515,8 @@ def play_file(play_info):
     if len(intro_items) > 0:
         playlist = play_all_files(intro_items, play_items=False)
         playlist.add(playurl, list_item)
+        if player.isPlaying():
+            player.stop()
         player.play(playlist)
     else:
         if len(sys.argv) > 1 and int(sys.argv[1]) > 0:
@@ -527,13 +530,19 @@ def play_file(play_info):
             playlist = xbmc.PlayList(xbmc.PLAYLIST_VIDEO)
             playlist.clear()
             playlist.add(playurl, list_item)
+            if player.isPlaying():
+                player.stop()
             player.play(playlist)
 
     if seek_time != 0:
         player.pause()
         monitor = xbmc.Monitor()
         count = 0
-        while not player.isPlaying() and not monitor.abortRequested() and count != 100:
+        same_file = previous_file is not None and previous_file == playurl
+        while ((not player.isPlaying()
+                or (not same_file and previous_file is not None
+                    and player.getPlayingFile() == previous_file))
+               and not monitor.abortRequested() and count != 100):
             count = count + 1
             xbmc.sleep(100)
 
