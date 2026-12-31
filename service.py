@@ -124,7 +124,7 @@ prev_user = home_window.get_property("user_name")
 first_run = True
 home_window.set_property('exit', 'False')
 
-while home_window.get_property('exit') == 'False':
+while home_window.get_property('exit') == 'False' and not playback_service.abortRequested():
     try:
         if xbmc.Player().isPlaying():
             last_random_movie_update = time.time() - (random_movie_list_interval - 15)
@@ -194,7 +194,8 @@ while home_window.get_property('exit') == 'False':
         log.error("{0}".format(traceback.format_exc()))
 
     first_run = False
-    xbmc.sleep(1000)
+    if playback_service.waitForAbort(1):
+        break
 
 image_server.stop()
 
