@@ -7,6 +7,7 @@
 		<left>0</left>
 		<top>0</top>
 	</coordinates>
+	<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
 
     <controls>
         <control type="button" id="9000">
