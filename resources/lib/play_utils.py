@@ -34,7 +34,7 @@ settings = xbmcaddon.Addon()
 
 def play_all_files(items, play_items=True):
     home_window = HomeWindow()
-    log.debug("playAllFiles called with items: {0}", items)
+    log.debug("playAllFiles called with items: {0}".format(items))
     server = settings.getSetting('server_address')
 
     playlist = xbmc.PlayList(xbmc.PLAYLIST_VIDEO)
@@ -1223,7 +1223,7 @@ def get_playing_data():
 
 
 def get_play_url(media_source, play_session_id, channel_id=None):
-    log.debug("get_play_url - media_source: {0}", media_source)
+    log.debug("get_play_url - media_source: {0}".format(media_source))
 
     # check if strm file Container
     if media_source.get('Container') == 'strm':
